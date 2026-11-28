@@ -1,6 +1,6 @@
 import os
 import time
-from urllib.parse import urljoin, urlparse
+from urllib.parse import urljoin, urlparse, urlunparse
 
 import bs4
 import requests
@@ -25,8 +25,9 @@ while queue and len(seen) < 50:
     page = requests.get(url, headers=headers, timeout=30)
     soup = bs4.BeautifulSoup(page.text, "html.parser")
     for link in soup.select("main a[href]"):
-        next_url = urljoin(url, link["href"].split("#")[0])
-        parsed = urlparse(next_url)
+        joined = urljoin(url, link["href"].split("#")[0])
+        parsed = urlparse(joined)
+        next_url = urlunparse((parsed.scheme, parsed.netloc, parsed.path, "", "", ""))
         if parsed.netloc != "www.canada.ca" or not parsed.path.startswith("/en/"):
             continue
         if next_url in seen or "/search" in parsed.path or parsed.path.endswith(".pdf"):
@@ -50,12 +51,25 @@ documents = loader.load()
 print(documents)
 
 text_splitter = RecursiveCharacterTextSplitter(chunk_size=1000, chunk_overlap=200, add_start_index=True)
-all_splits = text_splitter.split_documents(documents)
+all_splits = []
+seen_chunks = set()
+for doc in text_splitter.split_documents(documents):
+    key = " ".join(doc.page_content.split())
+    if not key or key in seen_chunks:
+        continue
+    seen_chunks.add(key)
+    all_splits.append(doc)
 
 print(all_splits)
 
 embeddings = VoyageAIEmbeddings(model="voyage-3-large")
 
+vector_store = Chroma(
+    collection_name="rag_data",
+    embedding_function=embeddings,
+    persist_directory="./chroma_db",
+)
+vector_store.delete_collection()
 vector_store = Chroma(
     collection_name="rag_data",
     embedding_function=embeddings,

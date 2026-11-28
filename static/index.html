@@ -159,6 +159,61 @@
 
     article.pending .body { color: var(--muted); }
 
+    .sources {
+      list-style: none;
+      margin: 8px 0 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .sources li {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .sources a {
+      color: var(--navy);
+      font-size: 0.9rem;
+      text-underline-offset: 2px;
+    }
+
+    .sources .author { color: var(--muted); font-size: 0.85rem; }
+
+    .copy-note {
+      margin: 6px 0 0;
+      color: var(--muted);
+      font-size: 0.8rem;
+    }
+
+    .notice {
+      padding: 10px 20px 14px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 0.75rem;
+      line-height: 1.4;
+    }
+
+    .notice a { color: inherit; }
+
+    .sources a:focus-visible {
+      outline: 2px solid var(--red);
+      outline-offset: 2px;
+    }
+
+    .badge {
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: #f3e2c4;
+      color: #6b4a12;
+      font-size: 0.72rem;
+      font-weight: 650;
+      letter-spacing: 0.02em;
+    }
+
     form {
       display: flex;
       gap: 10px;
@@ -220,7 +275,7 @@
       <div class="mark" aria-hidden="true">SC</div>
       <div>
         <h1>Service Canada Assistant</h1>
-        <p>Ask a question and get an answer from the indexed pages.</p>
+        <p>Unofficial demo. Answers come from copies of pages on canada.ca.</p>
       </div>
     </header>
     <main id="thread" aria-live="polite">
@@ -239,6 +294,14 @@
       <textarea id="question" rows="2" placeholder="Ask about a service, benefit, or program" required></textarea>
       <button type="submit">Ask</button>
     </form>
+    <footer class="notice">
+      Independent demo project, not affiliated with or endorsed by Service Canada or the Government of Canada.
+      Answers can be wrong or out of date: check the linked page on
+      <a href="https://www.canada.ca/en.html" target="_blank" rel="noopener noreferrer">canada.ca</a> before you act.
+      Content is reproduced from canada.ca for non-commercial use under its
+      <a href="https://www.canada.ca/en/transparency/terms.html" target="_blank" rel="noopener noreferrer">terms and conditions</a>.
+      © His Majesty the King in right of Canada.
+    </footer>
   </div>
   <script>
     const form = document.querySelector("form");
@@ -284,6 +347,78 @@
       return article;
     }
 
+    function sourceTitle(url) {
+      try {
+        const parts = new URL(url).pathname.replace(/\.html?$/, "").split("/").filter(Boolean);
+        const shown = parts.filter((part) => part !== "en" && part !== "fr").slice(-3);
+        return shown.map((part) => part.replace(/-/g, " ")).join(" / ");
+      } catch (error) {
+        return url;
+      }
+    }
+
+    function badgeStatus(url, status) {
+      if (status === "previous_version" || status === "archived") return status;
+      try {
+        const parts = new URL(url).pathname.toLowerCase().split("/");
+        if (parts.some((part) => part.startsWith("previous-version") || part.startsWith("version-precedente"))) {
+          return "previous_version";
+        }
+      } catch (error) {
+        return status || "current";
+      }
+      return status || "current";
+    }
+
+    function addSources(article, sources, statuses, titles, authors) {
+      const items = [];
+      const seen = new Set();
+      (sources || []).forEach((url, index) => {
+        if (!url || seen.has(url)) return;
+        seen.add(url);
+        items.push({
+          url,
+          status: badgeStatus(url, (statuses || [])[index]),
+          title: (titles || [])[index] || "",
+          author: (authors || [])[index] || "",
+        });
+      });
+      if (!items.length) return;
+      const list = document.createElement("ul");
+      list.className = "sources";
+      list.setAttribute("aria-label", "Sources");
+      items.forEach(({ url, status, title, author }) => {
+        const item = document.createElement("li");
+        const link = document.createElement("a");
+        link.href = url;
+        link.target = "_blank";
+        link.rel = "noopener noreferrer";
+        link.textContent = title || sourceTitle(url);
+        link.title = `Copy of the version at ${url}`;
+        item.append(link);
+        if (author) {
+          const by = document.createElement("span");
+          by.className = "author";
+          by.textContent = ` (${author})`;
+          item.append(by);
+        }
+        const badgeText = status === "previous_version" ? "Previous version" : status === "archived" ? "Archived" : "";
+        if (badgeText) {
+          const badge = document.createElement("span");
+          badge.className = "badge";
+          badge.textContent = badgeText;
+          item.append(badge);
+        }
+        list.append(item);
+      });
+      article.append(list);
+      const note = document.createElement("p");
+      note.className = "copy-note";
+      note.textContent = "Based on copies of these canada.ca pages. Open a page to check the official version.";
+      article.append(note);
+      thread.scrollTop = thread.scrollHeight;
+    }
+
     async function ask(question) {
       welcome.hidden = true;
       addMessage("user", question);
@@ -299,7 +434,8 @@
         });
         const data = await response.json();
         pending.remove();
-        addMessage("assistant", data.answer || data.error || "I do not know");
+        const article = addMessage("assistant", data.answer || data.error || "I do not know");
+        if (!data.error) addSources(article, data.sources, data.source_status, data.source_titles, data.source_authors);
       } catch (error) {
         pending.remove();
         addMessage("assistant", "The assistant could not be reached. Try again.");

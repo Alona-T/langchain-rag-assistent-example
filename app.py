@@ -39,11 +39,11 @@ class Handler(BaseHTTPRequestHandler):
             self._json(400, {"error": "Keep the question under 2000 characters."})
             return
         try:
-            answer = answer_question(question)
+            result = answer_question(question)
         except Exception as exc:
             self._json(500, {"error": f"The assistant could not answer: {exc}"})
             return
-        self._json(200, {"answer": answer})
+        self._json(200, result)
 
     def _json(self, status, payload):
         body = json.dumps(payload).encode()

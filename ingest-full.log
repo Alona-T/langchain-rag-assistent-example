@@ -1,0 +1,595 @@
+/Users/alona/Projects/service-canada-assistent-example/settings.py:62: LangChainDeprecationWarning: The class `Chroma` was deprecated in LangChain 0.2.9 and will be removed in 1.0. An updated version of the class exists in the `langchain-chroma package and should be used instead. To use it run `pip install -U `langchain-chroma` and import as `from `langchain_chroma import Chroma``.
+  return Chroma(
+42779 pages selected (42779 English, 0 French); 2 skipped by robots.txt
+Estimate: about 1,326,149 chunks, 265.2M tokens, about 23 h 46 min of fetching (1s delay per page), about $7.83 of voyage-4-large embeddings (first 200M tokens free per Voyage account)
+  robots.txt disallows https://www.canada.ca/en/immigration-refugees-citizenship/services/reference-include/levels-2027-en.html
+  robots.txt disallows https://www.canada.ca/en/army/services/line-sight/search.html
+13:23:15 [6/42779] skipped https://www.canada.ca/en/army/news-publications/2019.html: no <main> text
+13:23:16 [7/42779] skipped https://www.canada.ca/en/army/news-publications/2019/01.html: no <main> text
+13:23:17 [9/42779] skipped https://www.canada.ca/en/army/news-publications/2019/04.html: no <main> text
+13:23:18 [12/42779] skipped https://www.canada.ca/en/army/news-publications/2019/05.html: no <main> text
+13:23:20 [14/42779] skipped https://www.canada.ca/en/army/news-publications/2019/07.html: no <main> text
+13:23:21 [17/42779] skipped https://www.canada.ca/en/army/news-publications/2019/08.html: no <main> text
+13:23:22 [19/42779] skipped https://www.canada.ca/en/army/news-publications/2020.html: no <main> text
+13:23:23 [20/42779] skipped https://www.canada.ca/en/army/news-publications/2020/01.html: no <main> text
+13:23:24 [23/42779] skipped https://www.canada.ca/en/army/news-publications/2020/02.html: no <main> text
+13:23:25 [38/42779] skipped https://www.canada.ca/en/army/news-publications/2020/03.html: no <main> text
+13:23:27 [41/42779] skipped https://www.canada.ca/en/army/news-publications/2020/04.html: no <main> text
+13:23:28 [44/42779] skipped https://www.canada.ca/en/army/news-publications/2020/05.html: no <main> text
+13:23:29 [49/42779] skipped https://www.canada.ca/en/army/news-publications/2020/06.html: no <main> text
+13:23:31 [53/42779] skipped https://www.canada.ca/en/army/news-publications/2020/07.html: no <main> text
+13:23:32 [56/42779] skipped https://www.canada.ca/en/army/news-publications/2020/08.html: no <main> text
+13:23:33 [59/42779] skipped https://www.canada.ca/en/army/news-publications/2020/09.html: no <main> text
+13:23:34 [63/42779] skipped https://www.canada.ca/en/army/news-publications/2020/10.html: no <main> text
+13:23:36 [67/42779] skipped https://www.canada.ca/en/army/news-publications/2020/11.html: no <main> text
+13:23:37 [70/42779] skipped https://www.canada.ca/en/army/news-publications/2020/12.html: no <main> text
+13:23:38 [72/42779] skipped https://www.canada.ca/en/army/news-publications/2021.html: no <main> text
+13:23:39 [73/42779] skipped https://www.canada.ca/en/army/news-publications/2021/02.html: no <main> text
+13:23:40 [76/42779] skipped https://www.canada.ca/en/army/news-publications/2021/03.html: no <main> text
+13:23:42 [80/42779] skipped https://www.canada.ca/en/army/news-publications/2021/04.html: no <main> text
+13:23:43 [84/42779] skipped https://www.canada.ca/en/army/news-publications/2021/05.html: no <main> text
+13:23:44 [88/42779] skipped https://www.canada.ca/en/army/news-publications/2021/06.html: no <main> text
+13:23:45 [93/42779] skipped https://www.canada.ca/en/army/news-publications/2021/09.html: no <main> text
+13:23:47 [95/42779] skipped https://www.canada.ca/en/army/news-publications/2021/11.html: no <main> text
+13:23:48 [98/42779] skipped https://www.canada.ca/en/army/news-publications/2021/12.html: no <main> text
+13:23:49 [100/42779] skipped https://www.canada.ca/en/army/news-publications/2022.html: no <main> text
+13:23:50 [101/42779] skipped https://www.canada.ca/en/army/news-publications/2022/02.html: no <main> text
+13:23:51 [103/42779] skipped https://www.canada.ca/en/army/news-publications/2022/03.html: no <main> text
+13:23:53 [161/42779] skipped https://www.canada.ca/en/army/news-publications/podcast.html: no <main> text
+13:23:54 [177/42779] 0 chunks from https://www.canada.ca/en/army/news-publications/podcast/episodes.html
+13:23:55 [183/42779] skipped https://www.canada.ca/en/army/programs/environment.html: no <main> text
+13:23:56 [186/42779] skipped https://www.canada.ca/en/army/services/army-focus/culture-change.html: no <main> text
+13:23:58 [188/42779] skipped https://www.canada.ca/en/army/services/army-focus/force2025.html: no <main> text
+13:23:59 [189/42779] skipped https://www.canada.ca/en/army/services/army-focus/modernization.html: no <main> text
+13:24:00 [191/42779] skipped https://www.canada.ca/en/army/services/army-focus/readiness.html: no <main> text
+13:24:01 [193/42779] skipped https://www.canada.ca/en/army/services/army-focus/reconstitution.html: no <main> text
+13:24:03 [251/42779] 10 chunks from https://www.canada.ca/en/army/services/canadian-army-journal/articles/2024/short-bursts-kaempffer-with-a-few-guns-review.html
+13:24:04 [252/42779] 10 chunks from https://www.canada.ca/en/army/services/canadian-army-journal/articles/2024/short-bursts-kieley-social-media.html
+13:24:05 [253/42779] 13 chunks from https://www.canada.ca/en/army/services/canadian-army-journal/articles/2024/short-bursts-rudolph-navigating-cyberspace.html
+13:24:07 [254/42779] 10 chunks from https://www.canada.ca/en/army/services/canadian-army-journal/articles/2024/short-bursts-summerfield-leadership-development.html
+13:24:08 [255/42779] 46 chunks from https://www.canada.ca/en/army/services/canadian-army-journal/articles/2024/tdg1-blue-river.html
+13:24:09 [256/42779] 40 chunks from https://www.canada.ca/en/army/services/canadian-army-journal/articles/2024/tdg2-commitment-issues.html
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+13:24:12 [257/42779] 31 chunks from https://www.canada.ca/en/army/services/canadian-army-journal/articles/2024/tdg3-raid-gone-wrong.html
+13:24:13 [258/42779] 28 chunks from https://www.canada.ca/en/army/services/canadian-army-journal/articles/2024/tdg4-attack-on-narrow-pass.html
+13:24:14 [259/42779] 56 chunks from https://www.canada.ca/en/army/services/canadian-army-journal/articles/2025/21-2-bajo-insights-from-the-battle-of-marawi.html
+13:24:16 [260/42779] 11 chunks from https://www.canada.ca/en/army/services/canadian-army-journal/articles/2025/21-2-book-review-architecture-urban-space-and-war.html
+13:24:17 [261/42779] 13 chunks from https://www.canada.ca/en/army/services/canadian-army-journal/articles/2025/21-2-book-review-the-lighthouse-of-stalingrad.html
+13:24:18 [262/42779] 16 chunks from https://www.canada.ca/en/army/services/canadian-army-journal/articles/2025/21-2-book-review-urban-operations.html
+13:24:20 [263/42779] 86 chunks from https://www.canada.ca/en/army/services/canadian-army-journal/articles/2025/21-2-garcia-pla-new-technologies-in-urban-warfare.html
+13:24:21 [264/42779] 68 chunks from https://www.canada.ca/en/army/services/canadian-army-journal/articles/2025/21-2-geroux-russian-urban-operations-doctrine.html
+13:24:22 [265/42779] 50 chunks from https://www.canada.ca/en/army/services/canadian-army-journal/articles/2025/21-2-grau-russian-observations-of-ukrainian-territorial-forces.html
+13:24:23 [266/42779] 14 chunks from https://www.canada.ca/en/army/services/canadian-army-journal/articles/2025/21-2-halos-operational-readiness-through-wargaming.html
+13:24:25 [267/42779] 67 chunks from https://www.canada.ca/en/army/services/canadian-army-journal/articles/2025/21-2-knight-back-to-the-future.html
+13:24:26 [268/42779] 7 chunks from https://www.canada.ca/en/army/services/canadian-army-journal/articles/2025/21-2-masson-canadian-modernization-in-action.html
+13:24:27 [269/42779] 30 chunks from https://www.canada.ca/en/army/services/canadian-army-journal/articles/2025/21-2-singh-urban-warfare-experiences-and-lessons-from-batticaloa.html
+13:24:28 [270/42779] 59 chunks from https://www.canada.ca/en/army/services/canadian-army-journal/articles/2025/21-2-spencer-the-2020-battle-of-shusha.html
+13:24:30 [271/42779] 17 chunks from https://www.canada.ca/en/army/services/canadian-army-journal/articles/2025/short-bursts-csenkey-insights-for-canada.html
+13:24:31 [272/42779] 11 chunks from https://www.canada.ca/en/army/services/canadian-army-journal/articles/2025/short-bursts-curran-cots-drones.html
+13:24:32 [273/42779] 12 chunks from https://www.canada.ca/en/army/services/canadian-army-journal/articles/2025/short-bursts-dillard-rembowski-section-drills-1.html
+13:24:33 [274/42779] 12 chunks from https://www.canada.ca/en/army/services/canadian-army-journal/articles/2025/short-bursts-dillard-rembowski-section-drills-2.html
+13:24:34 [275/42779] 14 chunks from https://www.canada.ca/en/army/services/canadian-army-journal/articles/2025/short-bursts-jensen-latvia-reflections-3.html
+13:24:35 [276/42779] 18 chunks from https://www.canada.ca/en/army/services/canadian-army-journal/articles/2025/short-bursts-junior-members-key-to-lasting-culture-change.html
+13:24:37 [277/42779] 20 chunks from https://www.canada.ca/en/army/services/canadian-army-journal/articles/2025/short-bursts-restructuring-reserve-to-ensure-canadian-army-operational-success.html
+13:24:38 [278/42779] 27 chunks from https://www.canada.ca/en/army/services/canadian-army-journal/articles/2025/short-bursts-rolls-commanders-intent-redux.html
+13:24:39 [279/42779] 17 chunks from https://www.canada.ca/en/army/services/canadian-army-journal/articles/2025/short-bursts-talbot-et-al-medical-wargames.html
+13:24:41 [280/42779] 52 chunks from https://www.canada.ca/en/army/services/canadian-army-journal/articles/2026/22-1-belanger-road-safety-in-the-canadian-army.html
+13:24:42 [281/42779] 77 chunks from https://www.canada.ca/en/army/services/canadian-army-journal/articles/2026/22-1-belliveau-principle-of-four-afv-fighting-power-rebuttal.html
+13:24:43 [282/42779] 14 chunks from https://www.canada.ca/en/army/services/canadian-army-journal/articles/2026/22-1-book-review-ballistic-missile-proliferation.html
+13:24:44 [283/42779] 7 chunks from https://www.canada.ca/en/army/services/canadian-army-journal/articles/2026/22-1-book-review-planning-and-preparations-kursk-vol1.html
+13:24:46 [284/42779] 62 chunks from https://www.canada.ca/en/army/services/canadian-army-journal/articles/2026/22-1-fysh-all-terrain-tracked-carriers.html
+13:24:47 [285/42779] 27 chunks from https://www.canada.ca/en/army/services/canadian-army-journal/articles/2026/22-1-gallant-how-land-operations-stifles-excellence.html
+13:24:48 [286/42779] 28 chunks from https://www.canada.ca/en/army/services/canadian-army-journal/articles/2026/22-1-rolls-commander-intent-redux.html
+13:24:49 [287/42779] 66 chunks from https://www.canada.ca/en/army/services/canadian-army-journal/articles/2026/22-1-rostek-abcanz-human-dimension-interoperability-survey.html
+13:24:51 [288/42779] 68 chunks from https://www.canada.ca/en/army/services/canadian-army-journal/articles/2026/22-1-terrio-updated-canadian-armed-forces-ethos.html
+13:24:52 [289/42779] 27 chunks from https://www.canada.ca/en/army/services/canadian-army-journal/articles/2026/22-1-wentzel-biography-james-counsell.html
+13:24:53 [290/42779] 4 chunks from https://www.canada.ca/en/army/services/canadian-army-journal/articles/2026/22-1-wright-foreword.html
+13:24:54 [291/42779] 14 chunks from https://www.canada.ca/en/army/services/canadian-army-journal/articles/2026/gallant-fighting-like-a-wolf.html
+13:24:56 [292/42779] 19 chunks from https://www.canada.ca/en/army/services/canadian-army-journal/articles/2026/short-bursts-dossev-paradigms-and-punctuations.html
+13:24:57 [293/42779] 11 chunks from https://www.canada.ca/en/army/services/canadian-army-journal/caj-volume.html
+13:24:58 [294/42779] 1 chunks from https://www.canada.ca/en/army/services/canadian-army-journal/contact-us.html
+13:24:59 [295/42779] 1 chunks from https://www.canada.ca/en/army/services/canadian-army-journal/contact-us/thanks.html
+13:25:01 [296/42779] 1 chunks from https://www.canada.ca/en/army/services/canadian-army-journal/disclaimer.html
+13:25:02 [297/42779] 1 chunks from https://www.canada.ca/en/army/services/canadian-army-journal/featured-responses.html
+13:25:03 [298/42779] 1 chunks from https://www.canada.ca/en/army/services/canadian-army-journal/links-resources.html
+13:25:04 [299/42779] 10 chunks from https://www.canada.ca/en/army/services/canadian-army-journal/peer-review-policy.html
+13:25:05 [300/42779] 5 chunks from https://www.canada.ca/en/army/services/canadian-army-journal/short-bursts.html
+13:25:07 [301/42779] 2 chunks from https://www.canada.ca/en/army/services/canadian-army-journal/tactical-decision-games.html
+13:25:08 [302/42779] 9 chunks from https://www.canada.ca/en/army/services/carcajou.html
+13:25:09 [303/42779] 7 chunks from https://www.canada.ca/en/army/services/digital-nexus.html
+13:25:11 [304/42779] 1 chunks from https://www.canada.ca/en/army/services/equipment.html
+13:25:12 [305/42779] 8 chunks from https://www.canada.ca/en/army/services/equipment/cadpat-multi-terrain-mt-modernized-combat-uniform-frequently-asked-questions/mcu-mct-sizes.html
+13:25:13 [306/42779] 12 chunks from https://www.canada.ca/en/army/services/equipment/combat-boot-funding.html
+13:25:14 [307/42779] 3 chunks from https://www.canada.ca/en/army/services/equipment/vehicles.html
+13:25:15 [308/42779] 1 chunks from https://www.canada.ca/en/army/services/equipment/vehicles/armoured-combat-support-vehicle.html
+13:25:17 [309/42779] 2 chunks from https://www.canada.ca/en/army/services/equipment/vehicles/armoured-recovery-vehicle.html
+13:25:18 [310/42779] 2 chunks from https://www.canada.ca/en/army/services/equipment/vehicles/bison-armoured-vehicle.html
+13:25:19 [311/42779] 2 chunks from https://www.canada.ca/en/army/services/equipment/vehicles/buffalo.html
+13:25:19 progress: 311/42,779 pages, 1.2s per page, about 14.7 h left; added_pages=62 unchanged_pages=211 skipped_by_lastmod=211 failed_pages=38 chunks_added=1348 duplicate_chunks_skipped=7
+13:25:20 [312/42779] 2 chunks from https://www.canada.ca/en/army/services/equipment/vehicles/bv-206-tracked-carrier.html
+13:25:21 [313/42779] 2 chunks from https://www.canada.ca/en/army/services/equipment/vehicles/cougar.html
+13:25:23 [314/42779] 2 chunks from https://www.canada.ca/en/army/services/equipment/vehicles/coyote.html
+13:25:24 [315/42779] 1 chunks from https://www.canada.ca/en/army/services/equipment/vehicles/g-wagon.html
+13:25:25 [316/42779] 3 chunks from https://www.canada.ca/en/army/services/equipment/vehicles/husky.html
+13:25:26 [317/42779] 3 chunks from https://www.canada.ca/en/army/services/equipment/vehicles/leopard-2a4-tank.html
+13:25:28 [318/42779] 2 chunks from https://www.canada.ca/en/army/services/equipment/vehicles/light-armoured-vehicle-upgrade.html
+13:25:29 [319/42779] 2 chunks from https://www.canada.ca/en/army/services/equipment/vehicles/light-armoured-vehicle.html
+13:25:30 [320/42779] 2 chunks from https://www.canada.ca/en/army/services/equipment/vehicles/light-support-vehicle-wheeled.html
+13:25:31 [321/42779] 2 chunks from https://www.canada.ca/en/army/services/equipment/vehicles/vehicle-hlvw.html
+13:25:32 [322/42779] 2 chunks from https://www.canada.ca/en/army/services/equipment/vehicles/vehicle-lsvw.html
+13:25:33 [323/42779] 2 chunks from https://www.canada.ca/en/army/services/equipment/vehicles/vehicle-msvs.html
+13:25:35 [324/42779] 2 chunks from https://www.canada.ca/en/army/services/equipment/vehicles/vehicle-tapv.html
+13:25:36 [325/42779] 3 chunks from https://www.canada.ca/en/army/services/equipment/vehicles/vehicle-tlav.html
+13:25:37 [326/42779] 3 chunks from https://www.canada.ca/en/army/services/equipment/weapons.html
+13:25:39 [327/42779] 3 chunks from https://www.canada.ca/en/army/services/equipment/weapons/81-mm-mortar.html
+13:25:40 [328/42779] 1 chunks from https://www.canada.ca/en/army/services/equipment/weapons/browning-9mm-pistol.html
+13:25:41 [329/42779] 2 chunks from https://www.canada.ca/en/army/services/equipment/weapons/c15-sniper-rifle.html
+13:25:42 [330/42779] 2 chunks from https://www.canada.ca/en/army/services/equipment/weapons/c20-sniper-weapon.html
+13:25:44 [331/42779] 2 chunks from https://www.canada.ca/en/army/services/equipment/weapons/c22-modular-pistol.html
+13:25:45 [332/42779] 2 chunks from https://www.canada.ca/en/army/services/equipment/weapons/c3-105mm-howitzer.html
+13:25:46 [333/42779] 5 chunks from https://www.canada.ca/en/army/services/equipment/weapons/c6-general-purpose-machine-gun.html
+13:25:47 [334/42779] 2 chunks from https://www.canada.ca/en/army/services/equipment/weapons/c7a2-automatic-rifle.html
+13:25:48 [335/42779] 2 chunks from https://www.canada.ca/en/army/services/equipment/weapons/c9a2-light-machine-gun.html
+13:25:49 [336/42779] 2 chunks from https://www.canada.ca/en/army/services/equipment/weapons/carabine-c8a3.html
+13:25:51 [337/42779] 1 chunks from https://www.canada.ca/en/army/services/equipment/weapons/m2-browning-machine-gun.html
+13:25:52 [338/42779] 1 chunks from https://www.canada.ca/en/army/services/equipment/weapons/m72-law.html
+13:25:53 [339/42779] 2 chunks from https://www.canada.ca/en/army/services/equipment/weapons/m777-howitzer.html
+13:25:54 [340/42779] 1 chunks from https://www.canada.ca/en/army/services/equipment/weapons/mshb-qcb50-cal.html
+13:25:55 [372/42779] skipped https://www.canada.ca/en/army/services/honoraries.html: no <main> text
+13:25:57 [461/42779] 1 chunks from https://www.canada.ca/en/army/services/line-sight/articles/2021/10/the-unit-command-team-course.html
+13:25:58 [462/42779] 2 chunks from https://www.canada.ca/en/army/services/line-sight/articles/2021/10/training-resilient-soldiers.html
+13:25:59 [463/42779] 1 chunks from https://www.canada.ca/en/army/services/line-sight/articles/2021/11/army-operations-course-aoc.html
+13:26:00 [464/42779] 13 chunks from https://www.canada.ca/en/army/services/line-sight/articles/2021/11/back-to-basics.html
+13:26:02 [465/42779] 13 chunks from https://www.canada.ca/en/army/services/line-sight/articles/2021/11/brass-tacks-about-artificial-intelligence.html
+13:26:03 [466/42779] 6 chunks from https://www.canada.ca/en/army/services/line-sight/articles/2021/11/characteristics-of-canadas-fighting-regiments-in-the-italian-campaign.html
+13:26:04 [467/42779] 2 chunks from https://www.canada.ca/en/army/services/line-sight/articles/2021/11/close-engagement-land-power-in-an-age-of-uncertainty.html
+13:26:05 [468/42779] 5 chunks from https://www.canada.ca/en/army/services/line-sight/articles/2021/11/data-analytics-training-a-pme-opportunity.html
+13:26:07 [469/42779] 1 chunks from https://www.canada.ca/en/army/services/line-sight/articles/2021/11/formation-command-team-seminar-fcts.html
+13:26:08 [470/42779] 10 chunks from https://www.canada.ca/en/army/services/line-sight/articles/2021/11/notes-on-training-from-korea.html
+13:26:09 [471/42779] 25 chunks from https://www.canada.ca/en/army/services/line-sight/articles/2021/11/report-on-medak-pocket-operations.html
+13:26:11 [472/42779] 15 chunks from https://www.canada.ca/en/army/services/line-sight/articles/2021/11/shedding-the-weight.html
+13:26:12 [473/42779] 5 chunks from https://www.canada.ca/en/army/services/line-sight/articles/2021/11/sixteen-steps-of-battle-procedure.html
+13:26:13 [474/42779] 32 chunks from https://www.canada.ca/en/army/services/line-sight/articles/2021/11/the-art-of-leadership.html
+13:26:14 [475/42779] 1 chunks from https://www.canada.ca/en/army/services/line-sight/articles/2021/11/the-canadians-arrive-in-hong-kong.html
+13:26:16 [476/42779] 1 chunks from https://www.canada.ca/en/army/services/line-sight/articles/2021/12/act-the-operational-function.html
+13:26:17 [477/42779] 10 chunks from https://www.canada.ca/en/army/services/line-sight/articles/2021/12/book-review-praxis-tacticum-the-art-science-and-practice-of-military-tactics.html
+13:26:18 [478/42779] 4 chunks from https://www.canada.ca/en/army/services/line-sight/articles/2021/12/commander-canadian-armys-reading-list-supplement-no6.html
+13:26:20 [479/42779] 5 chunks from https://www.canada.ca/en/army/services/line-sight/articles/2021/12/land-operations-2021-adaptive-dispersed-operations.html
+13:26:21 [480/42779] 4 chunks from https://www.canada.ca/en/army/services/line-sight/articles/2021/12/the-capture-of-ortona.html
+13:26:22 [481/42779] 18 chunks from https://www.canada.ca/en/army/services/line-sight/articles/2022/01/a-digital-call-for-fires.html
+13:26:23 [482/42779] 15 chunks from https://www.canada.ca/en/army/services/line-sight/articles/2022/01/appreciating-the-situation.html
+13:26:25 [483/42779] 4 chunks from https://www.canada.ca/en/army/services/line-sight/articles/2022/01/assimilating-urban-battle-experience-the-canadians-at-ortona.html
+13:26:26 [484/42779] 2 chunks from https://www.canada.ca/en/army/services/line-sight/articles/2022/01/core-competencies-and-the-army-a-complex-yet-potentially-rewarding-relationship.html
+13:26:27 [485/42779] 9 chunks from https://www.canada.ca/en/army/services/line-sight/articles/2022/01/locked-on-new-radar-gives-artillery-weapon-location-and-air-surveillance.html
+13:26:28 [486/42779] 1 chunks from https://www.canada.ca/en/army/services/line-sight/articles/2022/01/nato-enhanced-forward-presence-battlegroup-latvia.html
+13:26:30 [487/42779] 13 chunks from https://www.canada.ca/en/army/services/line-sight/articles/2022/01/on-social-media.html
+13:26:31 [488/42779] 1 chunks from https://www.canada.ca/en/army/services/line-sight/articles/2022/01/the-battle-of-kapelsche-veer.html
+13:26:32 [489/42779] 24 chunks from https://www.canada.ca/en/army/services/line-sight/articles/2022/01/the-trouble-with-jit-in-military-operations-a-review.html
+13:26:33 [490/42779] 4 chunks from https://www.canada.ca/en/army/services/line-sight/articles/2022/02/commander-canadian-armys-reading-list-supplement-no-5.html
+13:26:35 [491/42779] 1 chunks from https://www.canada.ca/en/army/services/line-sight/articles/2022/02/faces-of-freedom-podcast.html
+13:26:36 [492/42779] 4 chunks from https://www.canada.ca/en/army/services/line-sight/articles/2022/02/insurgency-counterinsurgency-dynamics-mali.html
+13:26:37 [493/42779] 2 chunks from https://www.canada.ca/en/army/services/line-sight/articles/2022/02/jadex6-think-clearly-plan-wisely-act-boldly.html
+13:26:38 [494/42779] 2 chunks from https://www.canada.ca/en/army/services/line-sight/articles/2022/02/lessons-and-recommendations-from-the-war-in-ukraine.html
+13:26:40 [495/42779] 31 chunks from https://www.canada.ca/en/army/services/line-sight/articles/2022/02/offensive-cyber-in-the-canadian-armed-forces-opportunities-from-bill-c-51.html
+13:26:41 [496/42779] 84 chunks from https://www.canada.ca/en/army/services/line-sight/articles/2022/02/russias-1994-96-campaign-for-chechnya-a-failure-in-shaping-the-battlespace.html
+13:26:42 [497/42779] 27 chunks from https://www.canada.ca/en/army/services/line-sight/articles/2022/02/self-care-for-the-junior-army-officer.html
+13:26:43 [498/42779] 3 chunks from https://www.canada.ca/en/army/services/line-sight/articles/2022/02/supporting-the-plan-with-a-plan-for-support-creating-a-tactical-second-line-sustainment-plan-for-the-bfp-battle-group-in-latvia.html
+13:26:45 [499/42779] 7 chunks from https://www.canada.ca/en/army/services/line-sight/articles/2022/02/war-game-review.html
+13:26:46 [500/42779] 2 chunks from https://www.canada.ca/en/army/services/line-sight/articles/2022/02/where-ethics-and-legality-collide.html
+13:26:48 [501/42779] 27 chunks from https://www.canada.ca/en/army/services/line-sight/articles/2022/03/fight-club-commercial-off-the-shelf-personal-computer-wargames-for-tactics-training.html
+13:26:49 [502/42779] 9 chunks from https://www.canada.ca/en/army/services/line-sight/articles/2022/03/meghan-fitzpatricks-invisible-scars-mental-trauma-and-the-korean-war.html
+13:26:50 [503/42779] 2 chunks from https://www.canada.ca/en/army/services/line-sight/articles/2022/03/notes-on-being-an-operations-officer.html
+13:26:52 [504/42779] 2 chunks from https://www.canada.ca/en/army/services/line-sight/articles/2022/04/the-asymmetric-army.html
+13:26:53 [505/42779] 2 chunks from https://www.canada.ca/en/army/services/line-sight/articles/2022/05/canadian-army-ncos-with-andrew-brown.html
+13:26:54 [506/42779] 3 chunks from https://www.canada.ca/en/army/services/line-sight/articles/2022/05/col-ret-john-antals-top-warfighting-disrupters.html
+13:26:56 [507/42779] 3 chunks from https://www.canada.ca/en/army/services/line-sight/articles/2022/05/dispatches-military-engineers-in-afghanistan.html
+13:26:57 [508/42779] 1 chunks from https://www.canada.ca/en/army/services/line-sight/articles/2022/05/hitler-line-veterans-affairs-canada.html
+13:26:59 [509/42779] 58 chunks from https://www.canada.ca/en/army/services/line-sight/articles/2022/05/leveraging-artificial-intelligence-for-canadas-army.html
+13:27:00 [510/42779] 2 chunks from https://www.canada.ca/en/army/services/line-sight/articles/2022/05/somewhere-in-between-three-weeks-in-srebrenica.html
+13:27:01 [511/42779] 2 chunks from https://www.canada.ca/en/army/services/line-sight/articles/2022/05/the-army-reserve-in-canada-soldier-information-handbook.html
+13:27:03 [512/42779] 4 chunks from https://www.canada.ca/en/army/services/line-sight/articles/2022/05/the-role-of-armoured-reconnaissance-within-the-canadian-army.html
+13:27:04 [513/42779] 2 chunks from https://www.canada.ca/en/army/services/line-sight/articles/2022/06/d-day-and-the-battle-of-normandy.html
+13:27:05 [514/42779] 2 chunks from https://www.canada.ca/en/army/services/line-sight/articles/2022/06/dispatches-the-rcac-in-afghanistan-vol-18-no-1-april-2016.html
+13:27:07 [515/42779] 1 chunks from https://www.canada.ca/en/army/services/line-sight/articles/2022/06/the-staff-ride-a-planning-guide.html
+13:27:08 [516/42779] 2 chunks from https://www.canada.ca/en/army/services/line-sight/articles/2022/07/dispatches-the-artillery-corps-in-afghanistan.html
+13:27:10 [517/42779] 19 chunks from https://www.canada.ca/en/army/services/line-sight/articles/2022/07/stronger-together-leadership-lessons-from-partner-forces.html
+13:27:11 [518/42779] 2 chunks from https://www.canada.ca/en/army/services/line-sight/articles/2022/08/dispatches-the-royal-canadian-infantry-corps-in-afghanistan.html
+13:27:12 [519/42779] 1 chunks from https://www.canada.ca/en/army/services/line-sight/articles/2022/08/the-second-battle-of-arras.html
+13:27:13 [520/42779] 1 chunks from https://www.canada.ca/en/army/services/line-sight/articles/2022/09/canada-goes-to-war.html
+13:27:15 [521/42779] 33 chunks from https://www.canada.ca/en/army/services/line-sight/articles/2022/09/pathway-to-digitalization.html
+13:27:16 [522/42779] 3 chunks from https://www.canada.ca/en/army/services/line-sight/articles/2022/09/the-full-will-of-the-commander.html
+13:27:17 [523/42779] 2 chunks from https://www.canada.ca/en/army/services/line-sight/articles/2022/09/trust-and-leadership-the-australian-army-approach-to-mission-command.html
+13:27:19 [524/42779] 2 chunks from https://www.canada.ca/en/army/services/line-sight/articles/2022/10/canadian-armed-forces-retention-strategy.html
+13:27:20 [525/42779] 2 chunks from https://www.canada.ca/en/army/services/line-sight/articles/2022/11/bringing-a-knife-to-a-gunfight.html
+13:27:21 [526/42779] 2 chunks from https://www.canada.ca/en/army/services/line-sight/articles/2022/11/canadian-military-intelligence-book-launch.html
+13:27:23 [527/42779] 1 chunks from https://www.canada.ca/en/army/services/line-sight/articles/2022/11/command-the-operational-function.html
+13:27:24 [528/42779] 9 chunks from https://www.canada.ca/en/army/services/line-sight/articles/2022/11/enabling-operations-historical-vignette-9th-canadian-infantry-brigade-versus-25th-sspanzergrenadier-regiment.html
+13:27:25 [529/42779] 30 chunks from https://www.canada.ca/en/army/services/line-sight/articles/2022/11/the-principles-of-war-a-criticism-of-the-foundations-of-the-science-of-war.html
+13:27:26 [530/42779] 102 chunks from https://www.canada.ca/en/army/services/line-sight/articles/2022/12/a-perspective-on-cavalry.html
+13:27:28 progress: 530/42,779 pages, 1.3s per page, about 14.9 h left; added_pages=161 unchanged_pages=330 skipped_by_lastmod=330 failed_pages=39 chunks_added=2160 duplicate_chunks_skipped=8
+13:27:28 [531/42779] 15 chunks from https://www.canada.ca/en/army/services/line-sight/articles/2022/12/armoured-corps-modernization.html
+13:27:29 [532/42779] 4 chunks from https://www.canada.ca/en/army/services/line-sight/articles/2022/12/mission-command-problem-bounding-or-problem-solving.html
+13:27:30 [533/42779] 1 chunks from https://www.canada.ca/en/army/services/line-sight/articles/2023/01/canadian-armed-forces-in-the-arctic.html
+13:27:32 [534/42779] 1 chunks from https://www.canada.ca/en/army/services/line-sight/articles/2023/01/complete-collection-of-us-army-history-magazine.html
+13:27:33 [535/42779] 4 chunks from https://www.canada.ca/en/army/services/line-sight/articles/2023/01/from-ukraine-with-urgency.html
+13:27:34 [536/42779] 5 chunks from https://www.canada.ca/en/army/services/line-sight/articles/2023/01/left-out-of-battle-professional-discourse-in-the-canadian-armed-forces.html
+13:27:36 [537/42779] 4 chunks from https://www.canada.ca/en/army/services/line-sight/articles/2023/01/measuring-the-success-of-canadas-wars-the-hundred-days-offensive-as-a-case-study.html
+13:27:37 [538/42779] 3 chunks from https://www.canada.ca/en/army/services/line-sight/articles/2023/01/operation-assurance-planning-a-multi-national-force-for-rwanda-zaire.html
+13:27:38 [539/42779] 54 chunks from https://www.canada.ca/en/army/services/line-sight/articles/2023/01/russian-urban-combat-tactics-in-grozny.html
+13:27:40 [540/42779] 4 chunks from https://www.canada.ca/en/army/services/line-sight/articles/2023/01/united-nations-staff-officer-course.html
+13:27:41 [541/42779] 6 chunks from https://www.canada.ca/en/army/services/line-sight/articles/2023/02/biography-warrant-officer-marvin-macneill.html
+13:27:42 [542/42779] 3 chunks from https://www.canada.ca/en/army/services/line-sight/articles/2023/02/exercise-unified-resolve.html
+13:27:43 [543/42779] 1 chunks from https://www.canada.ca/en/army/services/line-sight/articles/2023/02/research-guides-at-library-of-the-marine-corps.html
+13:27:45 [544/42779] 3 chunks from https://www.canada.ca/en/army/services/line-sight/articles/2023/02/sharpening-the-combat-edge.html
+13:27:46 [545/42779] 4 chunks from https://www.canada.ca/en/army/services/line-sight/articles/2023/02/soldier-system-deliveries.html
+13:27:47 [546/42779] 3 chunks from https://www.canada.ca/en/army/services/line-sight/articles/2023/03/killing-for-their-country-a-new-look-at-killology.html
+13:27:49 [547/42779] 2 chunks from https://www.canada.ca/en/army/services/line-sight/articles/2023/03/planning-reserve-sub-unit-collective-training.html
+13:27:50 [548/42779] 3 chunks from https://www.canada.ca/en/army/services/line-sight/articles/2023/05/korea-and-the-enduring-experience-of-canadas-soldiers.html
+13:27:51 [549/42779] 8 chunks from https://www.canada.ca/en/army/services/line-sight/articles/2023/05/what-we-mean-by-culture.html
+13:27:53 [550/42779] 4 chunks from https://www.canada.ca/en/army/services/line-sight/articles/2023/09/thoughts-on-professional-development.html
+13:27:54 [551/42779] 3 chunks from https://www.canada.ca/en/army/services/line-sight/articles/2023/10/professional-development.html
+13:27:56 [552/42779] 7 chunks from https://www.canada.ca/en/army/services/line-sight/articles/2023/10/read-write-and-lead.html
+13:27:57 [553/42779] 6 chunks from https://www.canada.ca/en/army/services/line-sight/articles/2023/10/wargaming-take-that-hill.html
+13:27:58 [554/42779] 4 chunks from https://www.canada.ca/en/army/services/line-sight/articles/2023/11/the-canadian-army-in-afghanistan.html
+13:27:59 [555/42779] 16 chunks from https://www.canada.ca/en/army/services/line-sight/articles/2024/01/the-caf-ethos-trusted-to-serve.html
+13:28:01 [556/42779] 2 chunks from https://www.canada.ca/en/army/services/line-sight/articles/2024/05/op-unifier-roto-17.html
+13:28:02 [557/42779] 1 chunks from https://www.canada.ca/en/army/services/line-sight/articles/2024/07/4cmbg-armd-recce-sqn.html
+13:28:04 [558/42779] 1 chunks from https://www.canada.ca/en/army/services/line-sight/articles/2024/07/4cmbg-armd-regt-armd-sqn.html
+13:28:05 [559/42779] 2 chunks from https://www.canada.ca/en/army/services/line-sight/articles/2024/07/4cmbg-armd-regt-hq-sqn.html
+13:28:06 [560/42779] 1 chunks from https://www.canada.ca/en/army/services/line-sight/articles/2024/07/4cmbg-armd-regt.html
+13:28:08 [561/42779] 2 chunks from https://www.canada.ca/en/army/services/line-sight/articles/2024/07/4cmbg-arty-regt-fd-bty.html
+13:28:09 [562/42779] 1 chunks from https://www.canada.ca/en/army/services/line-sight/articles/2024/07/4cmbg-arty-regt-hq-svcs.html
+13:28:11 [563/42779] 2 chunks from https://www.canada.ca/en/army/services/line-sight/articles/2024/07/4cmbg-arty-regt-sta-bty.html
+13:28:12 [564/42779] 1 chunks from https://www.canada.ca/en/army/services/line-sight/articles/2024/07/4cmbg-arty-regt.html
+13:28:13 [565/42779] 2 chunks from https://www.canada.ca/en/army/services/line-sight/articles/2024/07/4cmbg-asic.html
+13:28:15 [566/42779] 1 chunks from https://www.canada.ca/en/army/services/line-sight/articles/2024/07/4cmbg-comp-aviation-bn.html
+13:28:16 [567/42779] 2 chunks from https://www.canada.ca/en/army/services/line-sight/articles/2024/07/4cmbg-electronic-warfare-sqn.html
+13:28:17 [568/42779] 1 chunks from https://www.canada.ca/en/army/services/line-sight/articles/2024/07/4cmbg-eng-regt.html
+13:28:18 [569/42779] 2 chunks from https://www.canada.ca/en/army/services/line-sight/articles/2024/07/4cmbg-engr-regt-armd-engr-sqn.html
+13:28:20 [650/42779] 0 chunks from https://www.canada.ca/en/army/services/line-sight/articles/2025/06/tactical-armoured-patrol-vehicle-tapv9.html
+13:28:21 [723/42779] 0 chunks from https://www.canada.ca/en/army/services/line-sight/professional-military-education-tools/3d-printing-library.html
+13:28:22 [724/42779] 0 chunks from https://www.canada.ca/en/army/services/line-sight/professional-military-education-tools/3d-printing-library/equipment-models.html
+13:28:24 [725/42779] 0 chunks from https://www.canada.ca/en/army/services/line-sight/professional-military-education-tools/3d-printing-library/model-map-kits.html
+13:28:25 [754/42779] skipped https://www.canada.ca/en/army/services/senior-leaders.html: no <main> text
+13:28:28 [804/42779] skipped https://www.canada.ca/en/border-services-agency/services/splash-arrivecan.html: no <main> text
+13:28:29 [1172/42779] 7 chunks from https://www.canada.ca/en/canadian-heritage/campaigns/olympic-paralympic-games/media.html
+13:28:31 [1173/42779] 21 chunks from https://www.canada.ca/en/canadian-heritage/campaigns/olympic-paralympic-games/messages.html
+13:28:32 [1174/42779] 7 chunks from https://www.canada.ca/en/canadian-heritage/campaigns/olympic-paralympic-games/messages/rules.html
+13:28:33 [1175/42779] 4 chunks from https://www.canada.ca/en/canadian-heritage/campaigns/olympic-paralympic-games/olympic-paralympic-digital-toolkit.html
+13:28:34 [1176/42779] 2 chunks from https://www.canada.ca/en/canadian-heritage/campaigns/olympic-paralympic-games/resources.html
+13:28:36 [1177/42779] 2 chunks from https://www.canada.ca/en/canadian-heritage/campaigns/olympic-paralympic-games/video-minister-paralympic.html
+13:28:37 [1178/42779] 2 chunks from https://www.canada.ca/en/canadian-heritage/campaigns/olympic-paralympic-games/video-minister.html
+13:28:38 [1179/42779] 2 chunks from https://www.canada.ca/en/canadian-heritage/campaigns/olympic-paralympic-games/video-paralympic.html
+13:28:39 [1180/42779] 1 chunks from https://www.canada.ca/en/canadian-heritage/campaigns/olympic-paralympic-games/video-winter-olympics.html
+13:28:41 [1181/42779] 1 chunks from https://www.canada.ca/en/canadian-heritage/campaigns/olympic-paralympic-games/video-winter-paralympic.html
+13:28:42 [1182/42779] 2 chunks from https://www.canada.ca/en/canadian-heritage/campaigns/olympic-paralympic-games/video.html
+13:28:44 [1183/42779] 2 chunks from https://www.canada.ca/en/canadian-heritage/campaigns/online-news-act.html
+13:28:45 [1184/42779] 3 chunks from https://www.canada.ca/en/canadian-heritage/campaigns/pan-parapan-american-games.html
+13:28:46 [1185/42779] 1 chunks from https://www.canada.ca/en/canadian-heritage/campaigns/pan-parapan-american-games/video-minister-qualtrough.html
+13:28:47 [1186/42779] 2 chunks from https://www.canada.ca/en/canadian-heritage/campaigns/pan-parapan-american-games/video-minister-welcome.html
+13:28:49 [1187/42779] 9 chunks from https://www.canada.ca/en/canadian-heritage/campaigns/playground-podium-summit.html
+13:28:50 [1188/42779] 2 chunks from https://www.canada.ca/en/canadian-heritage/campaigns/prince-edward-island-canada-games.html
+13:28:51 [1189/42779] 7 chunks from https://www.canada.ca/en/canadian-heritage/campaigns/renewal-museum-policy.html
+13:28:53 [1190/42779] 61 chunks from https://www.canada.ca/en/canadian-heritage/campaigns/renewal-museum-policy/canadian-museum-policy.html
+13:28:54 [1191/42779] 37 chunks from https://www.canada.ca/en/canadian-heritage/campaigns/renewal-museum-policy/guidelines.html
+13:28:56 [1192/42779] 155 chunks from https://www.canada.ca/en/canadian-heritage/campaigns/renewal-museum-policy/highlights-survey.html
+13:28:57 [1193/42779] 22 chunks from https://www.canada.ca/en/canadian-heritage/campaigns/renewal-museum-policy/presentation-towards-renewal.html
+13:28:59 [1194/42779] 52 chunks from https://www.canada.ca/en/canadian-heritage/campaigns/renewal-museum-policy/what-we-heard.html
+13:29:00 [1195/42779] 8 chunks from https://www.canada.ca/en/canadian-heritage/campaigns/soccer-2026.html
+13:29:01 [1196/42779] 2 chunks from https://www.canada.ca/en/canadian-heritage/campaigns/soccer-2026/celebrate.html
+13:29:03 [1197/42779] 2 chunks from https://www.canada.ca/en/canadian-heritage/campaigns/soccer-2026/discover-best-canada.html
+13:29:04 [1198/42779] 4 chunks from https://www.canada.ca/en/canadian-heritage/campaigns/soccer-2026/information-businesses.html
+13:29:05 [1199/42779] 6 chunks from https://www.canada.ca/en/canadian-heritage/campaigns/soccer-2026/information-fans-travellers.html
+13:29:06 [1200/42779] 8 chunks from https://www.canada.ca/en/canadian-heritage/campaigns/soccer-2026/press-room.html
+13:29:08 [1201/42779] 39 chunks from https://www.canada.ca/en/canadian-heritage/campaigns/state-youth/government-actions.html
+13:29:09 [1202/42779] 186 chunks from https://www.canada.ca/en/canadian-heritage/campaigns/state-youth/report.html
+13:29:10 [1203/42779] 3 chunks from https://www.canada.ca/en/canadian-heritage/campaigns/state-youth/video.html
+13:29:12 [1204/42779] 3 chunks from https://www.canada.ca/en/canadian-heritage/campaigns/summer-games-2022.html
+13:29:13 [1205/42779] 3 chunks from https://www.canada.ca/en/canadian-heritage/campaigns/summer-games-2025.html
+13:29:14 [1206/42779] 3 chunks from https://www.canada.ca/en/canadian-heritage/campaigns/tokyo-olympic-paralympic-games.html
+13:29:15 [1207/42779] 3 chunks from https://www.canada.ca/en/canadian-heritage/campaigns/tokyo-olympic-paralympic-games/paralympic-video.html
+13:29:17 [1208/42779] 3 chunks from https://www.canada.ca/en/canadian-heritage/campaigns/tokyo-olympic-paralympic-games/video.html
+13:29:18 [1209/42779] 203 chunks from https://www.canada.ca/en/canadian-heritage/campaigns/what-we-heard-ila.html
+13:29:19 [1210/42779] 2 chunks from https://www.canada.ca/en/canadian-heritage/campaigns/winter-games-2019.html
+13:29:21 [1211/42779] 4 chunks from https://www.canada.ca/en/canadian-heritage/campaigns/winter-games-2019/facts-statistics.html
+13:29:22 [1212/42779] 2 chunks from https://www.canada.ca/en/canadian-heritage/campaigns/winter-games-2019/government-investments.html
+13:29:23 [1213/42779] 5 chunks from https://www.canada.ca/en/canadian-heritage/campaigns/winter-games-2019/special-activities-initiatives.html
+13:29:24 [1214/42779] 1 chunks from https://www.canada.ca/en/canadian-heritage/campaigns/winter-games.html
+13:29:26 [1215/42779] 1 chunks from https://www.canada.ca/en/canadian-heritage/campaigns/winter-games/about.html
+13:29:27 [1216/42779] 2 chunks from https://www.canada.ca/en/canadian-heritage/campaigns/winter-games/social-media-movement.html
+13:29:28 [1217/42779] 2 chunks from https://www.canada.ca/en/canadian-heritage/campaigns/winter-games/social-media-movement/video.html
+13:29:29 [1218/42779] 1 chunks from https://www.canada.ca/en/canadian-heritage/campaigns/winter-lights.html
+13:29:30 [1219/42779] 1 chunks from https://www.canada.ca/en/canadian-heritage/campaigns/winter-lights/about.html
+13:29:32 [1220/42779] 1 chunks from https://www.canada.ca/en/canadian-heritage/campaigns/winter-lights/media-enquiries.html
+13:29:33 [1221/42779] 1 chunks from https://www.canada.ca/en/canadian-heritage/campaigns/winterlude.html
+13:29:34 [1222/42779] 3 chunks from https://www.canada.ca/en/canadian-heritage/campaigns/winterlude/about.html
+13:29:35 [1223/42779] 4 chunks from https://www.canada.ca/en/canadian-heritage/campaigns/winterlude/about/ice-hog.html
+13:29:36 [1224/42779] 5 chunks from https://www.canada.ca/en/canadian-heritage/campaigns/winterlude/about/over-years.html
+13:29:38 [1225/42779] 2 chunks from https://www.canada.ca/en/canadian-heritage/campaigns/winterlude/about/sign-language-video.html
+13:29:39 [1226/42779] 2 chunks from https://www.canada.ca/en/canadian-heritage/campaigns/winterlude/calendar-events.html
+13:29:39 progress: 1,226/42,779 pages, 1.3s per page, about 14.8 h left; added_pages=259 unchanged_pages=926 skipped_by_lastmod=926 failed_pages=41 chunks_added=3229 duplicate_chunks_skipped=29
+13:29:41 [1227/42779] 1 chunks from https://www.canada.ca/en/canadian-heritage/campaigns/winterlude/calendar-events/events.html
+13:29:42 [1228/42779] 1 chunks from https://www.canada.ca/en/canadian-heritage/campaigns/winterlude/calendar-events/weekend.html
+13:29:44 [1229/42779] 6 chunks from https://www.canada.ca/en/canadian-heritage/campaigns/winterlude/confederation-park.html
+13:29:45 [1230/42779] 1 chunks from https://www.canada.ca/en/canadian-heritage/campaigns/winterlude/media.html
+13:29:46 [1231/42779] 5 chunks from https://www.canada.ca/en/canadian-heritage/campaigns/winterlude/practical-information.html
+13:29:47 [1232/42779] 3 chunks from https://www.canada.ca/en/canadian-heritage/campaigns/winterlude/practical-information/hotels-restaurants.html
+13:29:49 [1233/42779] 4 chunks from https://www.canada.ca/en/canadian-heritage/campaigns/winterlude/practical-information/sno-bus.html
+13:29:50 [1234/42779] 3 chunks from https://www.canada.ca/en/canadian-heritage/campaigns/winterlude/practical-information/street-closures.html
+13:29:51 [1235/42779] 2 chunks from https://www.canada.ca/en/canadian-heritage/campaigns/winterlude/sculptures/ryan-hill-challenge.html
+13:29:52 [1236/42779] 1 chunks from https://www.canada.ca/en/canadian-heritage/campaigns/winterlude/site-map.html
+13:29:54 [1237/42779] 6 chunks from https://www.canada.ca/en/canadian-heritage/campaigns/winterlude/snowflake-kingdom.html
+13:29:55 [1238/42779] 2 chunks from https://www.canada.ca/en/canadian-heritage/campaigns/winterlude/sponsors-partners.html
+13:29:56 [1239/42779] 2 chunks from https://www.canada.ca/en/canadian-heritage/campaigns/winterlude/subscribe.html
+13:29:57 [1240/42779] 4 chunks from https://www.canada.ca/en/canadian-heritage/commemoration-duke-edinburgh.html
+13:29:59 [1241/42779] 1 chunks from https://www.canada.ca/en/canadian-heritage/commemoration-duke-edinburgh/photo-gallery.html
+13:30:00 [1242/42779] 12 chunks from https://www.canada.ca/en/canadian-heritage/commemoration-duke-edinburgh/photo-gallery/video-retrospective.html
+13:30:01 [1243/42779] 15 chunks from https://www.canada.ca/en/canadian-heritage/commemoration-duke-edinburgh/program.html
+13:30:03 [1244/42779] 24 chunks from https://www.canada.ca/en/canadian-heritage/commemoration-duke-edinburgh/watch-live.html
+13:30:04 [1245/42779] 4 chunks from https://www.canada.ca/en/canadian-heritage/commemoration-her-majesty-the-queen.html
+13:30:05 [1246/42779] 2 chunks from https://www.canada.ca/en/canadian-heritage/commemoration-her-majesty-the-queen/commemorative-portrait.html
+13:30:07 [1247/42779] 2 chunks from https://www.canada.ca/en/canadian-heritage/commemoration-her-majesty-the-queen/events.html
+13:30:08 [1248/42779] 20 chunks from https://www.canada.ca/en/canadian-heritage/commemoration-her-majesty-the-queen/events/program.html
+13:30:10 [1249/42779] 48 chunks from https://www.canada.ca/en/canadian-heritage/commemoration-her-majesty-the-queen/events/video-audio-description.html
+13:30:11 [1250/42779] 27 chunks from https://www.canada.ca/en/canadian-heritage/commemoration-her-majesty-the-queen/events/video.html
+13:30:12 [1251/42779] 20 chunks from https://www.canada.ca/en/canadian-heritage/commemoration-her-majesty-the-queen/her-majesty-and-canada.html
+13:30:13 [1252/42779] 4 chunks from https://www.canada.ca/en/canadian-heritage/commemoration-her-majesty-the-queen/honouring-her-majesty.html
+13:30:14 [1253/42779] 1 chunks from https://www.canada.ca/en/canadian-heritage/commemoration-her-majesty-the-queen/media-room.html
+13:30:16 [1254/42779] 1 chunks from https://www.canada.ca/en/canadian-heritage/commemoration-her-majesty-the-queen/official-statements.html
+13:30:17 [1255/42779] 1 chunks from https://www.canada.ca/en/canadian-heritage/commemoration-her-majesty-the-queen/photo-gallery.html
+13:30:18 [1256/42779] 12 chunks from https://www.canada.ca/en/canadian-heritage/commemoration-her-majesty-the-queen/photo-gallery/video-retrospective.html
+13:30:20 [1257/42779] 7 chunks from https://www.canada.ca/en/canadian-heritage/commemoration-her-majesty-the-queen/transition-crown.html
+13:30:21 [1258/42779] 2 chunks from https://www.canada.ca/en/canadian-heritage/commemoration/brian-mulroney.html
+13:30:22 [1259/42779] 14 chunks from https://www.canada.ca/en/canadian-heritage/commemoration/brian-mulroney/about.html
+13:30:23 [1260/42779] 1 chunks from https://www.canada.ca/en/canadian-heritage/commemoration/brian-mulroney/media-room.html
+13:30:24 [1261/42779] 1 chunks from https://www.canada.ca/en/canadian-heritage/commemoration/brian-mulroney/official-statements.html
+13:30:26 [1262/42779] 1 chunks from https://www.canada.ca/en/canadian-heritage/commemoration/brian-mulroney/site-map.html
+13:30:27 [1278/42779] 2 chunks from https://www.canada.ca/en/canadian-heritage/locations-fingerprinting.html
+13:30:28 [1279/42779] 46 chunks from https://www.canada.ca/en/canadian-heritage/newsroom/appointment-dorothy-myo-commissioner-indigenous-languages.html
+13:30:29 [1280/42779] 39 chunks from https://www.canada.ca/en/canadian-heritage/newsroom/installation-ceremony-of-mary-simon-as-the-30th-governor-general-of-canada.html
+13:30:30 [1281/42779] 31 chunks from https://www.canada.ca/en/canadian-heritage/newsroom/news-release-government-canada-contribution-indigenous-languages-north.html
+13:30:32 [1282/42779] 24 chunks from https://www.canada.ca/en/canadian-heritage/newsroom/news-release-government-supports-indigenous-broadcasting-saskatchewan.html
+13:30:34 [1283/42779] 95 chunks from https://www.canada.ca/en/canadian-heritage/newsroom/news-start-international-decade-indigenous-languages.html
+13:30:35 [1284/42779] 47 chunks from https://www.canada.ca/en/canadian-heritage/newsroom/statement-indigenous-peoples-day.html
+13:30:36 [1285/42779] 58 chunks from https://www.canada.ca/en/canadian-heritage/newsroom/statement-ministers-national-indigenous-languages-day.html
+13:30:38 [1286/42779] 60 chunks from https://www.canada.ca/en/canadian-heritage/newsroom/statement-national-day-truth-reconciliation.html
+13:30:39 [1287/42779] 59 chunks from https://www.canada.ca/en/canadian-heritage/newsroom/statement-national-indigenous-languages-day-2023.html
+13:30:41 [1288/42779] 4 chunks from https://www.canada.ca/en/canadian-heritage/programs/visual-arts-community.html
+13:30:42 [1289/42779] 4 chunks from https://www.canada.ca/en/canadian-heritage/programs/visual-arts-community/backgrounder.html
+13:30:43 [1290/42779] 2 chunks from https://www.canada.ca/en/canadian-heritage/programs/visual-arts-community/terms-conditions.html
+13:30:44 [1291/42779] 3 chunks from https://www.canada.ca/en/canadian-heritage/services/about-canada-capital.html
+13:30:45 [1292/42779] 13 chunks from https://www.canada.ca/en/canadian-heritage/services/about-human-rights.html
+13:30:47 [1293/42779] 14 chunks from https://www.canada.ca/en/canadian-heritage/services/about-human-rights/engagement-strategy-human-rights-reporting.html
+13:30:48 [1294/42779] 15 chunks from https://www.canada.ca/en/canadian-heritage/services/about-human-rights/protocol-follow-up-recommendations.html
+13:30:49 [1295/42779] 18 chunks from https://www.canada.ca/en/canadian-heritage/services/about-human-rights/protocol-fpt-consultations-human-rights-treaties.html
+13:30:50 [1296/42779] 3 chunks from https://www.canada.ca/en/canadian-heritage/services/about-movable-cultural-property.html
+13:30:52 [1297/42779] 50 chunks from https://www.canada.ca/en/canadian-heritage/services/about-movable-cultural-property/annual-report-2015-2016.html
+13:30:53 [1298/42779] 35 chunks from https://www.canada.ca/en/canadian-heritage/services/about-movable-cultural-property/annual-report-2016-2019.html
+13:30:54 [1299/42779] 26 chunks from https://www.canada.ca/en/canadian-heritage/services/about-movable-cultural-property/annual-report-export-import-2020.html
+13:30:55 [1300/42779] 21 chunks from https://www.canada.ca/en/canadian-heritage/services/about-movable-cultural-property/annual-report-export-import-2021.html
+13:30:56 [1301/42779] 24 chunks from https://www.canada.ca/en/canadian-heritage/services/about-movable-cultural-property/annual-report-export-import-2022.html
+13:30:57 [1302/42779] 21 chunks from https://www.canada.ca/en/canadian-heritage/services/about-movable-cultural-property/annual-report-export-import-2023.html
+13:30:59 [1303/42779] 25 chunks from https://www.canada.ca/en/canadian-heritage/services/about-movable-cultural-property/annual-report-export-import-2024.html
+13:31:00 [1304/42779] 1 chunks from https://www.canada.ca/en/canadian-heritage/services/about-movable-cultural-property/contact-us.html
+13:31:01 [1305/42779] 7 chunks from https://www.canada.ca/en/canadian-heritage/services/about-multiculturalism-anti-racism.html
+13:31:02 [1306/42779] 3 chunks from https://www.canada.ca/en/canadian-heritage/services/about-multiculturalism-anti-racism/about-act.html
+13:31:03 [1307/42779] 2 chunks from https://www.canada.ca/en/canadian-heritage/services/about-state-funerals.html
+13:31:05 [1308/42779] 1 chunks from https://www.canada.ca/en/canadian-heritage/services/anniversaries-significance.html
+13:31:06 [1309/42779] 3 chunks from https://www.canada.ca/en/canadian-heritage/services/anniversaries-significance/2017.html
+13:31:07 [1310/42779] 3 chunks from https://www.canada.ca/en/canadian-heritage/services/anniversaries-significance/2017/canada-150.html
+13:31:08 [1311/42779] 14 chunks from https://www.canada.ca/en/canadian-heritage/services/anniversaries-significance/2017/canada-150/at-a-glance.html
+13:31:10 [1312/42779] 2 chunks from https://www.canada.ca/en/canadian-heritage/services/anniversaries-significance/2017/canada-150/logo-info.html
+13:31:11 [1313/42779] 6 chunks from https://www.canada.ca/en/canadian-heritage/services/anniversaries-significance/2017/canada-150/video-canada-we-dream-of.html
+13:31:12 [1314/42779] 4 chunks from https://www.canada.ca/en/canadian-heritage/services/anniversaries-significance/2018.html
+13:31:13 [1315/42779] 3 chunks from https://www.canada.ca/en/canadian-heritage/services/anniversaries-significance/2019.html
+13:31:14 [1316/42779] 5 chunks from https://www.canada.ca/en/canadian-heritage/services/anniversaries-significance/2020.html
+13:31:16 [1317/42779] 11 chunks from https://www.canada.ca/en/canadian-heritage/services/anniversaries-significance/2021.html
+13:31:17 [1318/42779] 9 chunks from https://www.canada.ca/en/canadian-heritage/services/anniversaries-significance/2022.html
+13:31:18 [1319/42779] 12 chunks from https://www.canada.ca/en/canadian-heritage/services/anniversaries-significance/2023.html
+13:31:19 [1320/42779] 5 chunks from https://www.canada.ca/en/canadian-heritage/services/anniversaries-significance/2024.html
+13:31:21 [1321/42779] 7 chunks from https://www.canada.ca/en/canadian-heritage/services/anniversaries-significance/2025.html
+13:31:22 [1322/42779] 4 chunks from https://www.canada.ca/en/canadian-heritage/services/anniversaries-significance/2026.html
+13:31:23 [1323/42779] 9 chunks from https://www.canada.ca/en/canadian-heritage/services/anniversaries-significance/2027.html
+13:31:24 [1324/42779] 10 chunks from https://www.canada.ca/en/canadian-heritage/services/anthem-canada.html
+13:31:26 [1325/42779] 3 chunks from https://www.canada.ca/en/canadian-heritage/services/anthem-canada/history-o-canada.html
+13:31:27 [1326/42779] 4 chunks from https://www.canada.ca/en/canadian-heritage/services/anthem-canada/people-behind-anthem.html
+13:31:28 [1327/42779] 1 chunks from https://www.canada.ca/en/canadian-heritage/services/anthem-canada/video-national-anthem-asl.html
+13:31:29 [1328/42779] 1 chunks from https://www.canada.ca/en/canadian-heritage/services/art-monuments.html
+13:31:31 [1329/42779] 1 chunks from https://www.canada.ca/en/canadian-heritage/services/art-monuments/call-proposals.html
+13:31:32 [1330/42779] 7 chunks from https://www.canada.ca/en/canadian-heritage/services/art-monuments/monuments.html
+13:31:33 [1331/42779] 2 chunks from https://www.canada.ca/en/canadian-heritage/services/art-monuments/monuments/aboriginal-veterans.html
+13:31:35 [1332/42779] 3 chunks from https://www.canada.ca/en/canadian-heritage/services/art-monuments/monuments/aboriginal-veterans/video-aboriginal-veterans-youth-version.html
+13:31:36 [1333/42779] 3 chunks from https://www.canada.ca/en/canadian-heritage/services/art-monuments/monuments/aboriginal-veterans/video-aboriginal-veterans.html
+13:31:37 [1334/42779] 1 chunks from https://www.canada.ca/en/canadian-heritage/services/art-monuments/monuments/algonquin-chief-tessouat.html
+13:31:39 [1335/42779] 2 chunks from https://www.canada.ca/en/canadian-heritage/services/art-monuments/monuments/animals-war-dedication.html
+13:31:40 [1336/42779] 1 chunks from https://www.canada.ca/en/canadian-heritage/services/art-monuments/monuments/anishinabe-scout.html
+13:31:41 [1337/42779] 1 chunks from https://www.canada.ca/en/canadian-heritage/services/art-monuments/monuments/artillery.html
+13:31:42 [1338/42779] 2 chunks from https://www.canada.ca/en/canadian-heritage/services/art-monuments/monuments/canadian-building-trades.html
+13:31:43 [1339/42779] 1 chunks from https://www.canada.ca/en/canadian-heritage/services/art-monuments/monuments/canadian-fallen-korean-war.html
+13:31:45 [1340/42779] 3 chunks from https://www.canada.ca/en/canadian-heritage/services/art-monuments/monuments/canadian-firefighters.html
+13:31:46 [1341/42779] 3 chunks from https://www.canada.ca/en/canadian-heritage/services/art-monuments/monuments/canadian-firefighters/video-canadian-firefighters-youth-version.html
+13:31:46 progress: 1,341/42,779 pages, 1.3s per page, about 14.7 h left; added_pages=359 unchanged_pages=941 skipped_by_lastmod=941 failed_pages=41 chunks_added=4408 duplicate_chunks_skipped=47
+13:31:47 [1342/42779] 4 chunks from https://www.canada.ca/en/canadian-heritage/services/art-monuments/monuments/canadian-firefighters/video-canadian-firefighters.html
+13:31:48 [1343/42779] 2 chunks from https://www.canada.ca/en/canadian-heritage/services/art-monuments/monuments/canadian-tribute-human-rights.html
+13:31:50 [1344/42779] 1 chunks from https://www.canada.ca/en/canadian-heritage/services/art-monuments/monuments/canloan.html
+13:31:51 [1345/42779] 1 chunks from https://www.canada.ca/en/canadian-heritage/services/art-monuments/monuments/colonel-by.html
+13:31:52 [1346/42779] 3 chunks from https://www.canada.ca/en/canadian-heritage/services/art-monuments/monuments/colonel-by/video-colonel-by-youth-version.html
+13:31:53 [1347/42779] 3 chunks from https://www.canada.ca/en/canadian-heritage/services/art-monuments/monuments/colonel-by/video-colonel-by.html
+13:31:54 [1348/42779] 2 chunks from https://www.canada.ca/en/canadian-heritage/services/art-monuments/monuments/defence-hong-kong.html
+13:31:56 [1349/42779] 2 chunks from https://www.canada.ca/en/canadian-heritage/services/art-monuments/monuments/fallen-diplomats.html
+13:31:57 [1350/42779] 1 chunks from https://www.canada.ca/en/canadian-heritage/services/art-monuments/monuments/harper-sir-galahad.html
+13:31:58 [1351/42779] 3 chunks from https://www.canada.ca/en/canadian-heritage/services/art-monuments/monuments/harper-sir-galahad/video-harper-sir-galahad-youth-version.html
+13:32:19 [1438/42779] 3 chunks from https://www.canada.ca/en/canadian-heritage/services/art-monuments/temporary-exhibits.html
+13:32:38 [1483/42779] 4 chunks from https://www.canada.ca/en/canadian-heritage/services/artificial-intelligence-culture/engagement-consultations/national-summit.html
+13:32:38 [1526/42779] 0 chunks from https://www.canada.ca/en/canadian-heritage/services/combatting-racism-discrimination/anti-racism-strategy-2019-2022.html
+13:32:59 [1874/42779] 3 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/cavco-tax-credits/notices-bulletins/public-notice-2017-01/acceptable-online-services.html
+13:32:59 [1946/42779] 0 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/indigenous-peoples.html
+13:33:00 [1947/42779] 0 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/indigenous-peoples/expression-interest-third-party.html
+13:33:01 [1948/42779] 0 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/indigenous-peoples/interim-applications-time-limited-funding.html
+13:33:03 [1949/42779] 0 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/indigenous-peoples/interim-applications-time-limited-funding/application-guidelines.html
+13:33:04 [1950/42779] 0 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/indigenous-peoples/inuit-language-funding-model.html
+13:33:05 [1951/42779] 0 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/indigenous-peoples/inuit-language-funding-model/inuktitut-syllabics.html
+13:33:06 [1952/42779] 0 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/indigenous-peoples/inuit-language-funding-model/roman-orthography.html
+13:33:08 [1953/42779] 0 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/indigenous-peoples/languages.html
+13:33:09 [1954/42779] 0 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/indigenous-peoples/languages/application-guidelines.html
+13:33:10 [1955/42779] 0 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/indigenous-peoples/languages/onboarding-process-regionally-designated-organizations.html
+13:33:11 [1956/42779] 0 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/indigenous-peoples/metis-nation-language-funding-model.html
+13:33:12 [1957/42779] 0 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/indigenous-peoples/multi-distinction-indigenous-urban-organizations.html
+13:33:14 [1958/42779] 0 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/indigenous-peoples/multi-distinction-indigenous-urban-organizations/application-guidelines.html
+13:33:15 [1959/42779] 0 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/indigenous-peoples/northern-broadcasting.html
+13:33:16 [1960/42779] 0 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/indigenous-peoples/northern-broadcasting/application-guidelines.html
+13:33:17 [1961/42779] 0 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/indigenous-peoples/northern-broadcasting/government-canada-invests-indigenous-broadcasting.html
+13:33:19 [1962/42779] 9 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/information-covid-19.html
+13:33:20 [1963/42779] 0 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/information-covid-19/canadian-heritage.html
+13:33:21 [1964/42779] 0 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/information-covid-19/emergency-support-fund.html
+13:33:23 [1965/42779] 0 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/information-covid-19/emergency-support-fund/questions-answers.html
+13:33:24 [1966/42779] 0 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/information-covid-19/recipient-survey.html
+13:33:26 [1967/42779] 0 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/information-covid-19/summary-high-performance-sport.html
+13:33:27 [1968/42779] 0 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/information-covid-19/summary-indigenous-sport.html
+13:33:29 [1969/42779] 0 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/information-covid-19/summary-journalism.html
+13:33:30 [1970/42779] 0 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/information-covid-19/summary-notes-accessibility.html
+13:33:31 [1971/42779] 0 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/information-covid-19/summary-notes-antiracism-equity.html
+13:33:33 [1972/42779] 0 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/information-covid-19/summary-notes-broadcasting-sector.html
+13:33:34 [1973/42779] 0 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/information-covid-19/summary-notes-film-television-roundtable.html
+13:33:35 [1974/42779] 0 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/information-covid-19/summary-notes-green-recovery-sector-round-table.html
+13:33:37 [1975/42779] 0 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/information-covid-19/summary-notes-lgbtq2.html
+13:33:38 [1976/42779] 0 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/information-covid-19/summary-notes-libraries-archives.html
+13:33:40 [1977/42779] 0 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/information-covid-19/summary-notes-live-performance.html
+13:33:41 [1978/42779] 0 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/information-covid-19/summary-notes-music-sector.html
+13:33:42 [1979/42779] 0 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/information-covid-19/summary-notes-performance-french.html
+13:33:44 [1980/42779] 0 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/information-covid-19/summary-notes-visual-multimedia.html
+13:33:45 [1981/42779] 0 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/information-covid-19/summary-publishing-sector.html
+13:33:47 [1982/42779] 0 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/information-covid-19/summary-recreational-sport.html
+13:33:48 [1983/42779] 0 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/information-covid-19/survey-recipient.html
+13:33:49 [1984/42779] 5 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/local-journalism-initiative.html
+13:33:51 [1985/42779] 4 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/local-journalism-initiative/glossary.html
+13:33:52 [1986/42779] 3 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/local-journalism-initiative/mandated-organizations.html
+13:33:53 [1987/42779] 2 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/media-fund.html
+13:33:54 [1988/42779] 6 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/media-fund/appointment-opportunity-pia.html
+13:33:56 [1989/42779] 4 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/movable-cultural-property.html
+13:33:57 [1990/42779] 25 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/movable-cultural-property/application-guidelines.html
+13:33:58 [1991/42779] 23 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/movable-cultural-property/designated-organizations.html
+13:33:59 [1992/42779] 6 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/multiculturalism-anti-racism.html
+13:34:00 [1993/42779] 3 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/multiculturalism-anti-racism/community-capacity-building.html
+13:34:01 [1994/42779] 35 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/multiculturalism-anti-racism/community-capacity-building/application-guidelines.html
+13:34:03 [1995/42779] 8 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/multiculturalism-anti-racism/events.html
+13:34:04 [1996/42779] 34 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/multiculturalism-anti-racism/events/application-guidelines.html
+13:34:05 [1997/42779] 3 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/multiculturalism-anti-racism/national-holocaust-remembrance-program.html
+13:34:06 [1998/42779] 28 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/multiculturalism-anti-racism/national-holocaust-remembrance-program/application-guidelines.html
+13:34:07 [1999/42779] 3 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/multiculturalism-anti-racism/projects.html
+13:34:08 [2000/42779] 29 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/multiculturalism-anti-racism/projects/application-guidelines-anti-hate.html
+13:34:10 [2001/42779] 30 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/multiculturalism-anti-racism/projects/application-guidelines.html
+13:34:11 [2002/42779] 11 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/multiculturalism-anti-racism/video-how-complete-application-package-multiculturalism-anti-racism.html
+13:34:12 [2003/42779] 4 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/museums-assistance.html
+13:34:13 [2004/42779] 4 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/museums-assistance/access-heritage.html
+13:34:14 [2005/42779] 3 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/museums-assistance/access-heritage/forms-accessheritage.html
+13:34:16 [2006/42779] 26 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/museums-assistance/application-guide.html
+13:34:17 [2007/42779] 47 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/museums-assistance/application-guidelines.html
+13:34:18 [2008/42779] 4 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/museums-assistance/canada-france.html
+13:34:19 [2009/42779] 41 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/museums-assistance/canada-france/application-guidelines.html
+13:34:20 [2010/42779] 3 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/museums-assistance/canada-france/forms-canadafrance.html
+13:34:22 [2011/42779] 4 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/museums-assistance/canada-strong-pass-initiative.html
+13:34:23 [2012/42779] 17 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/museums-assistance/canada-strong-pass-initiative/application-guidelines.html
+13:34:24 [2013/42779] 4 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/museums-assistance/collections-management.html
+13:34:25 [2014/42779] 24 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/museums-assistance/collections-management/application-guidelines.html
+13:34:27 [2015/42779] 2 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/museums-assistance/collections-management/forms-collections.html
+13:34:28 [2016/42779] 5 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/museums-assistance/digital-access-heritage.html
+13:34:29 [2017/42779] 25 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/museums-assistance/digital-access-heritage/application-guidelines.html
+13:34:30 [2018/42779] 2 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/museums-assistance/digital-access-heritage/forms.html
+13:34:32 [2019/42779] 4 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/museums-assistance/exhibition-circulation.html
+13:34:33 [2020/42779] 25 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/museums-assistance/exhibition-circulation/application-guidelines.html
+13:34:34 [2021/42779] 2 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/museums-assistance/exhibition-circulation/forms-exhibitions.html
+13:34:35 [2022/42779] 2 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/museums-assistance/glossary.html
+13:34:37 [2023/42779] 6 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/museums-assistance/indigenous-heritage.html
+13:34:38 [2024/42779] 25 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/museums-assistance/indigenous-heritage/application-guidelines.html
+13:34:40 [2025/42779] 2 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/museums-assistance/indigenous-heritage/forms-indigenous.html
+13:34:41 [2026/42779] 4 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/museums-assistance/recovery-fund-heritage-orgs.html
+13:34:42 [2027/42779] 17 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/museums-assistance/recovery-fund-heritage-orgs/application-guidelines.html
+13:34:43 [2028/42779] 3 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/museums-assistance/reopening-fund-heritage-organizations.html
+13:34:45 [2029/42779] 13 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/museums-assistance/reopening-fund-heritage-organizations/application-guidelines-reopening-fund.html
+13:34:46 [2030/42779] 3 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/music-fund.html
+13:34:47 [2031/42779] 3 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/music-fund/collective-initiatives.html
+13:34:47 progress: 2,031/42,779 pages, 1.4s per page, about 15.7 h left; added_pages=456 updated_pages=3 unchanged_pages=1531 skipped_by_lastmod=1531 failed_pages=41 chunks_added=5010 duplicate_chunks_skipped=818 chunks_deleted=13
+13:34:49 [2032/42779] 4 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/music-fund/individual-initiatives.html
+13:34:50 [2033/42779] 4 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/national-acadian-day-funding.html
+13:34:51 [2034/42779] 24 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/national-acadian-day-funding/application-guidelines.html
+13:34:52 [2035/42779] 3 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/odyssey.html
+13:34:53 [2036/42779] 14 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/official-languages.html
+13:34:55 [2037/42779] 4 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/official-languages/appreciation-rapprochement.html
+13:34:56 [2038/42779] 18 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/official-languages/appreciation-rapprochement/application-guidelines.html
+13:34:57 [2039/42779] 3 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/official-languages/bilingual-services.html
+13:34:58 [2040/42779] 17 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/official-languages/bilingual-services/application-guidelines.html
+13:35:00 [2041/42779] 6 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/official-languages/community-cultural-action.html
+13:35:01 [2042/42779] 22 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/official-languages/community-cultural-action/application-guidelines.html
+13:35:02 [2043/42779] 5 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/official-languages/community-spaces-fund.html
+13:35:04 [2044/42779] 8 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/official-languages/cooperation-community.html
+13:35:05 [2045/42779] 23 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/official-languages/cooperation-community/application-guidelines.html
+13:35:06 [2166/42779] 4 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/young-canada-works/delivery-organizations.html
+13:35:08 [2167/42779] 3 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/young-canada-works/employers.html
+13:35:09 [2168/42779] 6 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/young-canada-works/employers/careers-heritage-employers.html
+13:35:10 [2169/42779] 2 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/young-canada-works/employers/careers-heritage-employers/employer-selection-criteria-canadian-internships.html
+13:35:11 [2170/42779] 3 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/young-canada-works/employers/careers-heritage-employers/employer-selection-criteria-international-internships.html
+13:35:12 [2171/42779] 28 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/young-canada-works/employers/careers-heritage-employers/guide-building-careers-heritage.html
+13:35:14 [2172/42779] 3 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/young-canada-works/employers/checklist-employers.html
+13:35:15 [2173/42779] 18 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/young-canada-works/employers/employer-guide.html
+13:35:16 [2174/42779] 6 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/young-canada-works/employers/heritage-organizations-employers.html
+13:35:18 [2175/42779] 22 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/young-canada-works/employers/heritage-organizations-employers/employer-guide.html
+13:35:19 [2176/42779] 1 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/young-canada-works/employers/heritage-organizations-employers/employer-selection-criteria-jobs.html
+13:35:20 [2177/42779] 4 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/young-canada-works/employers/official-languages-employers.html
+13:35:21 [2178/42779] 2 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/young-canada-works/employers/official-languages-employers/employer-selection-criteria-jobs.html
+13:35:23 [2179/42779] 18 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/young-canada-works/employers/questions-employers.html
+13:35:24 [2180/42779] 11 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/young-canada-works/glossary.html
+13:35:25 [2181/42779] 5 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/young-canada-works/students-graduates.html
+13:35:26 [2182/42779] 7 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/young-canada-works/students-graduates/careers-heritage-graduates.html
+13:35:28 [2183/42779] 4 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/young-canada-works/students-graduates/checklist-interns.html
+13:35:29 [2184/42779] 3 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/young-canada-works/students-graduates/checklist-summer-students.html
+13:35:30 [2185/42779] 5 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/young-canada-works/students-graduates/heritage-organizations-students.html
+13:35:31 [2186/42779] 6 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/young-canada-works/students-graduates/official-languages-students.html
+13:35:33 [2187/42779] 7 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/young-canada-works/students-graduates/questions-students-graduates.html
+13:35:34 [2188/42779] 7 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/youth-take-charge.html
+13:35:35 [2189/42779] 32 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/youth-take-charge/application-guidelines.html
+13:35:36 [2190/42779] 1 chunks from https://www.canada.ca/en/canadian-heritage/services/funding/youth-take-charge/forms.html
+13:35:38 [2191/42779] 3 chunks from https://www.canada.ca/en/canadian-heritage/services/games-francophonie-about.html
+13:35:39 [2192/42779] 5 chunks from https://www.canada.ca/en/canadian-heritage/services/games-francophonie-past.html
+13:35:41 [2193/42779] 18 chunks from https://www.canada.ca/en/canadian-heritage/services/games-francophonie-past/medalists.html
+13:35:43 [2194/42779] 272 chunks from https://www.canada.ca/en/canadian-heritage/services/half-masting-notices.html
+13:35:44 [2195/42779] 1 chunks from https://www.canada.ca/en/canadian-heritage/services/half-masting-subscription.html
+13:35:45 [2196/42779] 1 chunks from https://www.canada.ca/en/canadian-heritage/services/half-masting-subscription/confirmation.html
+13:35:47 [2197/42779] 1 chunks from https://www.canada.ca/en/canadian-heritage/services/half-masting-subscription/confirmation/active.html
+13:35:48 [2198/42779] 4 chunks from https://www.canada.ca/en/canadian-heritage/services/historical-boundaries-canada.html
+13:35:50 [2199/42779] 6 chunks from https://www.canada.ca/en/canadian-heritage/services/history-canada.html
+13:35:51 [2200/42779] 8 chunks from https://www.canada.ca/en/canadian-heritage/services/history-copyright-canada.html
+13:35:52 [2201/42779] 2 chunks from https://www.canada.ca/en/canadian-heritage/services/honours-military-symbols.html
+13:35:53 [2202/42779] 9 chunks from https://www.canada.ca/en/canadian-heritage/services/how-rights-protected.html
+13:35:54 [2203/42779] 56 chunks from https://www.canada.ca/en/canadian-heritage/services/how-rights-protected/guide-canadian-charter-rights-freedoms.html
+13:35:56 [2204/42779] 10 chunks from https://www.canada.ca/en/canadian-heritage/services/human-rights-commemorative-days.html
+13:35:57 [2205/42779] 2 chunks from https://www.canada.ca/en/canadian-heritage/services/human-rights-commemorative-days/human-rights-day.html
+13:35:58 [2206/42779] 1 chunks from https://www.canada.ca/en/canadian-heritage/services/human-rights-complaints.html
+13:36:00 [2207/42779] 5 chunks from https://www.canada.ca/en/canadian-heritage/services/human-rights-complaints/about.html
+13:36:01 [2208/42779] 4 chunks from https://www.canada.ca/en/canadian-heritage/services/human-rights-complaints/filing-complaint.html
+13:36:02 [2209/42779] 12 chunks from https://www.canada.ca/en/canadian-heritage/services/human-rights-complaints/international.html
+13:36:04 [2210/42779] 1 chunks from https://www.canada.ca/en/canadian-heritage/services/human-rights-complaints/provincial-territorial-agencies.html
+13:36:05 [2211/42779] 10 chunks from https://www.canada.ca/en/canadian-heritage/services/human-rights-glossary.html
+13:36:07 [2212/42779] 5 chunks from https://www.canada.ca/en/canadian-heritage/services/import-cultural-property.html
+13:36:09 [2213/42779] 7 chunks from https://www.canada.ca/en/canadian-heritage/services/import-cultural-property/returns.html
+13:36:10 [2214/42779] 4 chunks from https://www.canada.ca/en/canadian-heritage/services/important-commemorative-days.html
+13:36:11 [2215/42779] 4 chunks from https://www.canada.ca/en/canadian-heritage/services/important-commemorative-days/anniversary-statute-westminster.html
+13:36:12 [2216/42779] 2 chunks from https://www.canada.ca/en/canadian-heritage/services/important-commemorative-days/commonwealth-day.html
+13:36:14 [2217/42779] 2 chunks from https://www.canada.ca/en/canadian-heritage/services/important-commemorative-days/sir-john-macdonald-day.html
+13:36:15 [2218/42779] 7 chunks from https://www.canada.ca/en/canadian-heritage/services/important-commemorative-days/victoria-day.html
+13:36:17 [2219/42779] 4 chunks from https://www.canada.ca/en/canadian-heritage/services/indigenous-languages-act.html
+13:36:18 [2220/42779] 63 chunks from https://www.canada.ca/en/canadian-heritage/services/indigenous-languages-act/denesuline.html
+13:36:20 [2221/42779] 44 chunks from https://www.canada.ca/en/canadian-heritage/services/indigenous-languages-act/innu-aimun.html
+13:36:22 [2222/42779] 35 chunks from https://www.canada.ca/en/canadian-heritage/services/indigenous-languages-act/inuktitut-north-baffin.html
+13:36:23 [2223/42779] 65 chunks from https://www.canada.ca/en/canadian-heritage/services/indigenous-languages-act/michif.html
+13:36:25 [2224/42779] 51 chunks from https://www.canada.ca/en/canadian-heritage/services/indigenous-languages-act/mikmaq.html
+13:36:27 [2225/42779] 36 chunks from https://www.canada.ca/en/canadian-heritage/services/indigenous-languages-act/oji-cree.html
+13:36:28 [2226/42779] 62 chunks from https://www.canada.ca/en/canadian-heritage/services/indigenous-languages-act/plains-cree.html
+13:36:30 [2227/42779] 3 chunks from https://www.canada.ca/en/canadian-heritage/services/indigenous-languages-symposium.html
+13:36:31 [2228/42779] 64 chunks from https://www.canada.ca/en/canadian-heritage/services/indigenous-languages-symposium/report-january-2021-inuktitut.html
+13:36:53 canada.ca: ReadTimeout on https://www.canada.ca/en/canadian-heritage/services/indigenous-languages-symposium/report-january-2021.html; waiting 30s before retry 1 of 6
+13:37:43 canada.ca: ReadTimeout on https://www.canada.ca/en/canadian-heritage/services/indigenous-languages-symposium/report-january-2021.html; waiting 60s before retry 2 of 6
+13:39:04 canada.ca: ReadTimeout on https://www.canada.ca/en/canadian-heritage/services/indigenous-languages-symposium/report-january-2021.html; waiting 120s before retry 3 of 6
+13:41:25 canada.ca: ReadTimeout on https://www.canada.ca/en/canadian-heritage/services/indigenous-languages-symposium/report-january-2021.html; waiting 300s before retry 4 of 6
+13:46:45 canada.ca: ReadTimeout on https://www.canada.ca/en/canadian-heritage/services/indigenous-languages-symposium/report-january-2021.html; waiting 600s before retry 5 of 6
+13:57:06 canada.ca: ReadTimeout on https://www.canada.ca/en/canadian-heritage/services/indigenous-languages-symposium/report-january-2021.html; waiting 900s before retry 6 of 6

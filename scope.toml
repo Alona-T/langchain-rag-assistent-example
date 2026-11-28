@@ -1,0 +1,101 @@
+# What ingest_sitemap.py indexes. Edit this file to change the scope;
+# command-line flags (--prefix, --sitemap, --language) override it for one run.
+#
+# Page counts are English pages that robots.txt allows, from the canada.ca
+# sitemaps on 2026-11-27. Run `python ingest_sitemap.py --inventory pages.csv`
+# for every English page, and `--dry-run` for the current count and cost.
+
+# Languages to keep: "en", "fr" or both.
+languages = ["en"]
+
+# STEP 1 (now): the pages behind canada.ca's most requested tasks
+# (design.canada.ca/top-tasks-for-canada-ca.html). About 7,360 English pages,
+# about 4 to 6 hours. Counted from the sitemaps on 2026-11-27.
+#
+# STEP 2 (later): to index more, uncomment sections below (or add prefixes)
+# and run again. Pages already stored are kept and not fetched again; nothing
+# is deleted unless you run with --prune.
+sections = [
+    # Whole sections, for later. Pages, of which news releases:
+    # "health-canada",                        # 14,942   1,744
+    # "revenue-agency",                       # 12,474   1,167
+    # "public-health",                        #  8,988   1,806
+    # "immigration-refugees-citizenship",     #  8,421   1,877  (also 4,329 corporate pages)
+    # "employment-social-development",        #  7,922   3,576
+    # "canadian-heritage",                    #  6,338   3,575
+    # "housing-infrastructure-communities",   #  5,982   5,981  news only
+    # "department-finance",                   #  4,576   2,440
+    # "public-services-procurement",          #  4,493   1,728
+    # "innovation-science-economic-development",  # 3,614  3,613  news only
+    # "natural-resources-canada",             #  2,445   2,443  news only
+    # "parks-canada",                         #  2,287   2,286  news only
+    # "services",                             #  2,178       4
+    # "transport-canada",                     #  1,856   1,855  news only
+    # "fisheries-oceans",                     #  1,750   1,749  news only
+    # "public-safety-canada",                 #  1,615   1,487
+    # "border-services-agency",               #  1,157   1,115
+    # "army",                                 #  1,093       0
+    # "shared-services",                      #    695      42
+    # "government",                           #    605       0
+    # "security-intelligence-service",        #    506      58
+    # "immigration-refugee",                  #     15      13
+    # "statistics-canada",                    #      8       7
+    # "contact",                              #      5       0
+]
+
+# The sitemaps the top-task pages are listed in.
+sitemaps = [
+    "https://www.canada.ca/en/immigration-refugees-citizenship.sitemap.xml",
+    "https://www.canada.ca/en/revenue-agency.sitemap.xml",
+    "https://www.canada.ca/en/services.sitemap.xml",
+    "https://www.canada.ca/en/employment-social-development.sitemap.xml",
+    "https://www.canada.ca/en/public-services-procurement.sitemap.xml",
+    "https://www.canada.ca/en/government.sitemap.xml",
+]
+
+# Only pages under these paths are indexed from those sitemaps.
+prefixes = [
+    # Immigration, citizenship, passports: visas, eTA, work and study permits,
+    # Express Entry, application status, processing times, PR card. 2,112 pages.
+    "/en/immigration-refugees-citizenship/services/",
+
+    # CRA: My Account, tax slips, T1, notice of assessment, TFSA, GST/HST,
+    # refunds, payroll, Canada Child Benefit, payments. 3,557 pages.
+    "/en/revenue-agency/services/tax/",
+    "/en/revenue-agency/services/e-services/",
+    "/en/revenue-agency/services/child-family-benefits/",
+    "/en/revenue-agency/services/benefits/",
+    "/en/revenue-agency/services/payments/",
+    "/en/revenue-agency/services/make-a-payment",
+    "/en/revenue-agency/services/update-information",
+    "/en/revenue-agency/services/support-difficult",
+    "/en/services/taxes/",
+    # Optional, 4,648 more pages (long T4/T1 guides): about 7 to 9 hours in total.
+    # "/en/revenue-agency/services/forms-publications/",
+
+    # EI, CPP/OAS, payment dates, dental care plan, disability benefit, SIN,
+    # My Service Canada Account, direct deposit, sign-in. 1,691 pages.
+    "/en/services/benefits/",
+    "/en/employment-social-development/programs/ei/",
+    "/en/employment-social-development/programs/disability/",
+    "/en/employment-social-development/programs/pensions/",
+    "/en/employment-social-development/services/my-account",
+    "/en/employment-social-development/services/sin",
+    "/en/employment-social-development/services/student-financial-aid/",
+    "/en/employment-social-development/services/foreign-workers/",
+    "/en/public-services-procurement/services/payments-to-from-government/",
+    "/en/government/sign-in-online-account",
+]
+
+# Path fragments to leave out of every section. News releases are left out
+# (about 38,566 pages, 41% of the total), which brings the scope to about
+# 55,400 pages. Corporate pages are left out too (decided 2026-11-27).
+# Delete a line below to index those pages again.
+exclude = [
+    "/news/",
+    "/corporate/",     # reports, audits, evaluations: about 13,000 pages, but long ones.
+                       # In the first run they were 37% of pages and 64% of chunks.
+]
+
+# Note: /en/service-canada/ is disallowed by canada.ca/robots.txt, so it is
+# never fetched whatever is listed here.
