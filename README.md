@@ -26,7 +26,7 @@ you type a question → nearest chunks → Claude → answer in the chat
 | Method | Path | What it does |
 | --- | --- | --- |
 | GET | `/` | Chat page (`static/index.html`) |
-| POST | `/ask` | Body `{"question": "..."}`. Returns `{"answer": "...", "contexts": ["..."], "sources": ["..."], "source_status": ["..."], "source_titles": ["..."], "source_authors": ["..."]}`. The page shows the answer and, for each source, the page title linked to the original on canada.ca and the department that published it. A previous version is badged. Questions must be 1–2000 characters. |
+| POST | `/ask` | Body `{"question": "..."}`. Returns `{"answer": "...", "contexts": ["..."], "sources": ["..."], "source_status": ["..."], "source_titles": ["..."], "source_authors": ["..."], "disclaimer": "..."}`. Every answer carries a fixed "not legal, tax, immigration or financial advice" note, added by code rather than by the model so it cannot be left out. The page shows the answer and, for each source, the page title linked to the original on canada.ca and the department that published it. A previous version is badged. Questions must be 1–2000 characters. |
 
 The page is only bound to your machine, at [http://127.0.0.1:8765](http://127.0.0.1:8765). Suggested questions on the welcome screen are sent the same way as anything you type.
 
@@ -114,6 +114,14 @@ pip install pytest
 python -m pytest tests -q
 ```
 
+## Index report
+
+The index (`chroma_db/`, several GB) is not committed: it is too large for GitHub and anyone can rebuild it with `ingest_sitemap.py`. [`INDEX_REPORT.md`](INDEX_REPORT.md) is the committed record of what it holds: pages and chunks per topic and department, freshness, estimated tokens, and how the indexing runs went (retries, time spent). Regenerate it after a run, offline and free:
+
+```bash
+python index_report.py
+```
+
 ## Run the chat
 
 ```bash
@@ -133,11 +141,13 @@ Open [http://127.0.0.1:8765](http://127.0.0.1:8765), type a question, and press 
 | `settings.py` | Embedding model and the Chroma collection it fills |
 | `freshness.py` | Tags current, previous-version and archived pages; ranks current ones first |
 | `evals/freshness_cases.csv` | Eval cases for up-to-date answers |
-| `tests/` | Offline tests for `ingest_sitemap.py` and `freshness.py` |
+| `index_report.py` | Writes `INDEX_REPORT.md` from the local index and the ingest logs |
+| `INDEX_REPORT.md` | What the local index holds, and how it was built |
+| `tests/` | Offline tests for `ingest_sitemap.py`, `freshness.py` and `index_report.py` |
 | `query_rag.py` | Retrieve three chunks and ask Claude for an answer |
 | `app.py` | Local web server for the chat |
 | `static/index.html` | Chat page |
-| `chroma_db/` | Stored embeddings (created by `rag_data.py`) |
+| `chroma_db/` | Stored embeddings (gitignored; rebuild with `ingest_sitemap.py`) |
 | `.env.example` | Variable names only, safe to commit |
 | `.env` | Your API keys (gitignored) |
 

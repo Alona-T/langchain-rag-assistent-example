@@ -183,6 +183,13 @@
 
     .sources .author { color: var(--muted); font-size: 0.85rem; }
 
+    .disclaimer {
+      margin: 8px 0 0;
+      color: var(--muted);
+      font-size: 0.8rem;
+      font-style: italic;
+    }
+
     .copy-note {
       margin: 6px 0 0;
       color: var(--muted);
@@ -435,7 +442,15 @@
         const data = await response.json();
         pending.remove();
         const article = addMessage("assistant", data.answer || data.error || "I do not know");
-        if (!data.error) addSources(article, data.sources, data.source_status, data.source_titles, data.source_authors);
+        if (!data.error) {
+          addSources(article, data.sources, data.source_status, data.source_titles, data.source_authors);
+          if (data.disclaimer) {
+            const note = document.createElement("p");
+            note.className = "disclaimer";
+            note.textContent = data.disclaimer;
+            article.append(note);
+          }
+        }
       } catch (error) {
         pending.remove();
         addMessage("assistant", "The assistant could not be reached. Try again.");

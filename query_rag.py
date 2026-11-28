@@ -20,6 +20,12 @@ vector_store = settings.open_vector_store(embeddings)
 # In-scope pages in the voyage-3-large index landed under 1.0 and unrelated
 # questions above it. Re-check this cutoff with the evals for voyage-4-large.
 MAX_DISTANCE = 1.0
+
+# Added to every answer by code, not by the model, so it is always there.
+DISCLAIMER = (
+    "This is general information, not legal, tax, immigration or financial advice. "
+    "Check the official page on canada.ca or contact the department before you act."
+)
 TOP_K = 3
 
 prompt = ChatPromptTemplate.from_template(
@@ -90,6 +96,7 @@ def answer_question(question: str) -> dict:
             "source_status": [],
             "source_titles": [],
             "source_authors": [],
+            "disclaimer": DISCLAIMER,
         }
     docs_content = "\n\n".join(f"{freshness.label(doc.metadata)}\n{doc.page_content}" for doc in docs)
     message = prompt.invoke({"question": question, "context": docs_content})
@@ -101,11 +108,13 @@ def answer_question(question: str) -> dict:
         "source_status": statuses,
         "source_titles": titles,
         "source_authors": authors,
+        "disclaimer": DISCLAIMER,
     }
 
 
 if __name__ == "__main__":
     result = answer_question("Does Canada offer EI benefits?")
     print(result["answer"])
+    print(result["disclaimer"])
     for source in result["sources"]:
         print(source)

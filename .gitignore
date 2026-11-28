@@ -3,3 +3,5 @@ __pycache__/
 *.pyc
 .env
 chroma_db/
+# Ingest logs are large; INDEX_REPORT.md summarizes them.
+ingest-*.log
